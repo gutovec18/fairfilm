@@ -1,18 +1,17 @@
 import { Button } from '../components/ui/Button'
 import { PageHero } from '../components/ui/PageHero'
+import { useCommon } from '../i18n/copy'
 import { media } from '../lib'
 
 export function NotFound() {
+  const t = useCommon().notFound
   return (
-    <PageHero
-      crumbs={[{ label: '404' }]}
-      title={'Tahle scéna\nse *nenatočila*'}
-      lead="Stránka, kterou hledáte, neexistuje nebo byla přesunuta."
-      image={media('stills/still-05.webp')}
-      size="compact"
-    >
-      <div style={{ marginTop: '2rem' }}>
-        <Button to="/">Zpět na úvod</Button>
+    <PageHero title={t.heading} lead={t.lead} image={media('stills/still-05.webp')} size="compact">
+      <div style={{ marginTop: '2rem', display: 'flex', flexWrap: 'wrap', gap: '0.8rem' }}>
+        <Button page="home">{t.back}</Button>
+        <Button page="contact" variant="ghost">
+          {t.contact}
+        </Button>
       </div>
     </PageHero>
   )

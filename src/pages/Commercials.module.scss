@@ -81,3 +81,24 @@
     color: rgba($paper, 0.72);
   }
 }
+
+/* On-set photo supplied by the client, shown uncropped */
+.onSet {
+  margin: 0;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 16px;
+  }
+
+  figcaption {
+    margin-top: 0.9rem;
+    font-family: $font-mono;
+    font-size: 0.72rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: $muted;
+  }
+}

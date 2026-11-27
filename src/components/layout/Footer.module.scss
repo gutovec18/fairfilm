@@ -56,7 +56,7 @@
   font-size: 0.95rem;
   color: rgba($paper, 0.7);
 
-  h3 {
+  h2 {
     @include eyebrow;
     margin-bottom: 0.6rem;
     color: $paper;
@@ -97,6 +97,19 @@
   color: $muted;
 }
 
+// "Cookie settings" (only when analytics is configured): sits next to "Back to top"
+.consent {
+  margin-left: auto;
+  @include eyebrow;
+  text-decoration: underline;
+  text-underline-offset: 0.3em;
+  transition: color 0.3s;
+
+  @include hover {
+    color: $paper;
+  }
+}
+
 .top {
   display: inline-flex;
   align-items: center;
@@ -107,4 +120,31 @@
   @include hover {
     color: $brand;
   }
+}
+
+.address {
+  display: grid;
+  gap: 0.45rem;
+  font-style: normal;
+}
+
+.nav {
+  ul {
+    display: grid;
+    gap: 0.45rem;
+  }
+}
+
+.sub {
+  margin: 0.45rem 0 0.2rem;
+  padding-left: 0.9rem;
+  border-left: 1px solid $line-strong;
+  font-size: 0.88rem;
+  color: rgba($paper, 0.6);
+}
+
+.langItem {
+  margin-top: 0.6rem;
+  @include eyebrow;
+  color: $brand;
 }

@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "eyebrow": "Film and video production · Prague",
+    "title": "Videos that\nwork for\n*you*.",
+    "showreel": "Showreel",
+    "consult": "Free consultation"
+  },
+  "technique": {
+    "label": "Our equipment",
+    "title": "We shoot on\n*cinema* gear",
+    "imageAlt": "ARRI Alexa cinema camera with lens and matte box, backlit",
+    "items": {
+      "camera": {
+        "kicker": "Camera",
+        "title": "RED 8K · ARRI · Sony",
+        "text": "Digital cinematography in up to 8K. The same equipment used for feature films and commercials for global brands."
+      },
+      "optics": {
+        "kicker": "Lenses",
+        "title": "Zeiss CP.3 sets",
+        "text": "Every lens has its own character. We choose ours for the story, not the price list."
+      },
+      "onSet": {
+        "kicker": "On set",
+        "title": "See the result instantly",
+        "text": "Calibrated monitors, Sennheiser and Sound Devices audio, lights up to 12 kW. The director is at the monitor with you."
+      }
+    },
+    "action": {
+      "kicker": "Action",
+      "title": "Camera rolling.",
+      "text": "From the first consultation to the final master. Everything under one roof.",
+      "imageAlt": "Film crew shooting in a studio, silhouettes against the light",
+      "link": "Film crew and equipment"
+    }
+  },
+  "showreel": {
+    "label": "Showreel",
+    "title": "Films, commercials\nand *documentaries*",
+    "intro": "We shoot for the BBC, Discovery Channel, National Geographic, Mercedes-Benz, Pepsi, UNICEF, Wolt and many others. We bring the same quality to brands and companies.",
+    "playerTitle": "Showreel Fairfilm Prague",
+    "link": "More of our work"
+  },
+  "process": {
+    "label": "How we work together",
+    "title": "From idea\nto *result*",
+    "link": "The process step by step",
+    "steps": {
+      "consult": {
+        "title": "Initial consultation",
+        "text": "In a no-obligation conversation, we clarify the project's goal, the target audience and how the video will be used. We help define what the video really needs to achieve."
+      },
+      "concept": {
+        "title": "Concept and script",
+        "text": "We propose the creative direction, the storytelling style and the structure of the message. We then draw up a script and a production plan to fit your budget and strategy."
+      },
+      "production": {
+        "title": "Shooting and post-production",
+        "text": "Crew, equipment, locations and directing the shoot. Then editing, sound, colour grading and the final fine-tuning of emotion and pace."
+      },
+      "impact": {
+        "title": "Ready to use",
+        "text": "We deliver the video optimised for the web, social media, campaigns and presentations, and advise you on how to get the most out of it."
+      }
+    }
+  },
+  "services": {
+    "label": "What we do",
+    "title": "From spots\nto *features*",
+    "items": {
+      "spot": { "title": "Commercials", "note": "TV · online · social media" },
+      "corporate": { "title": "Corporate video", "note": "B2B · trade fairs · employer branding" },
+      "film": { "title": "Film and documentary", "note": "Feature films · TV shows" },
+      "science": { "title": "Science and technology", "note": "Laboratories · industry · manufacturing" },
+      "interview": { "title": "Interviews and storytelling", "note": "Testimonials · portraits · campaigns" },
+      "aiArt": { "title": "AI Art", "note": "Robophilosophy · AI design" }
+    }
+  },
+  "clients": {
+    "label": "Clients",
+    "title": "Companies that\n*trust* us",
+    "link": "Our work and clients"
+  },
+  "divisions": {
+    "label": "Production",
+    "title": "Everything under\none *roof*",
+    "link": "All production services"
+  }
+}

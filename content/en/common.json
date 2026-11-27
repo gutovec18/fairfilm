@@ -1,0 +1,138 @@
+{
+  "claim": "Videos that work for you",
+  "skipLink": "Skip to content",
+  "language": {
+    "current": "English",
+    "other": "Čeština",
+    "otherShort": "CZ",
+    "otherLabel": "This page in Czech"
+  },
+  "pages": {
+    "home": {
+      "label": "Home",
+      "note": "Film and video production"
+    },
+    "production": {
+      "label": "Production",
+      "note": "Showreel and work samples"
+    },
+    "videoProduction": {
+      "label": "Video production",
+      "note": "Corporate, events, interviews"
+    },
+    "aiArt": {
+      "label": "AI Art",
+      "note": "Robophilosophy and AI design"
+    },
+    "studio": {
+      "label": "Studio",
+      "note": "Green-screen studio, Prague 2"
+    },
+    "filmCrew": {
+      "label": "Film crew",
+      "note": "RED 8K, ARRI, Sony"
+    },
+    "tvCrew": {
+      "label": "TV crew",
+      "note": "FS7, FX6, XDCAM"
+    },
+    "soundCrew": {
+      "label": "Sound",
+      "note": "Film, TV and commercials"
+    },
+    "academy": {
+      "label": "Fairfilm Academy",
+      "note": "Courses and workshops"
+    },
+    "corporate": {
+      "label": "Corporate video",
+      "note": "B2B, trade fairs, employer branding"
+    },
+    "commercials": {
+      "label": "Commercials",
+      "note": "TV, online, social media"
+    },
+    "contact": {
+      "label": "Contact",
+      "note": "Free consultation"
+    }
+  },
+  "header": {
+    "homeLabel": "Fairfilm, home page",
+    "navLabel": "Main navigation",
+    "mobileNavLabel": "Mobile navigation",
+    "cta": "Consultation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "megaKicker": "AV production",
+    "megaTitle": "Showreel and samples"
+  },
+  "breadcrumbLabel": "Breadcrumb",
+  "footer": {
+    "about": "Film and video production from Prague for broadcasters, brands and institutions around the world.",
+    "international": "International production · fairfilm.eu",
+    "contactHeading": "Contact",
+    "directorLabel": "Director",
+    "studioHeading": "Studio",
+    "billingHeading": "Registered office and billing address",
+    "vatPayer": "VAT registered",
+    "navHeading": "Navigation",
+    "navLabel": "Site map",
+    "copyright": "The content of this website is protected by copyright.",
+    "trademark": "is a registered trademark.",
+    "rights": "All rights reserved.",
+    "toTop": "Back to top",
+    "cookieSettings": "Cookie settings"
+  },
+  "cta": {
+    "eyebrow": "Free consultation",
+    "title": "Let's find out what a *new* *video* can do for your brand.",
+    "lead": "A no-obligation consultation directly with the director. No middlemen, no unnecessary costs and no loss of the original idea.",
+    "primary": "Book a consultation",
+    "role": "Director · Producer · FAMU graduate",
+    "portraitAlt": "Director Jiří Kairos Zeiner"
+  },
+  "clientsLabel": "Companies that trust us",
+  "video": {
+    "play": "Play",
+    "playVideo": "Play video",
+    "ring": "Play • Watch • Play • Watch • ",
+    "pause": "Pause",
+    "replay": "Play again",
+    "loading": "Loading",
+    "player": "Player",
+    "position": "Video position",
+    "mute": "Mute",
+    "unmute": "Unmute",
+    "volume": "Volume",
+    "fullscreen": "Full screen",
+    "exitFullscreen": "Exit full screen"
+  },
+  "backgroundVideo": {
+    "pause": "Pause background video",
+    "play": "Play background video"
+  },
+  "error": {
+    "text": "This page could not be loaded.",
+    "reload": "Reload"
+  },
+  "notFound": {
+    "title": "Page not found | Fairfilm",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "label": "404",
+    "heading": "This scene\nwas never *shot*",
+    "lead": "The page you are looking for does not exist or has been moved.",
+    "back": "Back to home",
+    "contact": "Contact us"
+  },
+  "redirect": {
+    "moved": "This page has moved to a new address:"
+  },
+  "consent": {
+    "label": "Consent to visitor statistics",
+    "title": "Visitor statistics",
+    "text": "We would like to measure visits with Google Analytics (cookies) to see what works on this site. You can change your choice at any time in the footer.",
+    "accept": "Accept",
+    "reject": "Reject"
+  }
+}

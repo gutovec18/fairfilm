@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Filmový\n*štáb*",
+    "lead": "Film, hrané televizní pořady a reklamy. Štáb s digitální kinematografickou kamerou, od RED 8K po klasickou ARRICAM 35 mm."
+  },
+  "cameras": {
+    "label": "Kamery",
+    "title": "Digitální\n*kinematografie*",
+    "intro": "Sada pevných objektivů Zeiss a zoomy podle výběru. Jinou kameru rádi zajistíme podle vašeho přání.",
+    "items": {
+      "red": {
+        "tag": "Hlavní kamera",
+        "title": "RED Epic 8K Helium",
+        "text": "Filmový štáb s kamerou RED EPIC 8K HELIUM DSMC2 S35, kamerou pro digitální kinematografii.",
+        "specs": [
+          { "k": "Rozlišení", "v": "2K, 4K, 6K, 8K · 4:4:4" },
+          { "k": "Senzor", "v": "Super 35" },
+          { "k": "Optika", "v": "Sada pevných objektivů Zeiss, zoomy podle výběru" }
+        ]
+      },
+      "alexa": {
+        "tag": "Reklama a film",
+        "title": "ARRI Alexa · Amira · Mini",
+        "text": "Kamera se senzorem Super 35 mm a rozlišením 3,4K pro digitální kinematografii a výrobu reklamních spotů.",
+        "specs": [
+          { "k": "Senzor", "v": "Super 35 mm, 3,4K" },
+          { "k": "Optika", "v": "Sada pevných objektivů a zoom podle výběru" }
+        ]
+      },
+      "f55": {
+        "tag": "Film",
+        "title": "Sony PMW-F55",
+        "text": "Kamera se senzorem Super 35 mm a rozlišením 4K pro digitální kinematografii.",
+        "specs": [
+          { "k": "Senzor", "v": "Super 35 mm, 4K" },
+          { "k": "Optika", "v": "Sada pevných objektivů a zoom podle výběru" }
+        ]
+      },
+      "fs7": {
+        "tag": "TV a dokument",
+        "title": "Sony PXW-FS7",
+        "text": "Senzor Super 35 mm pro kinematografický styl obrazu.",
+        "specs": [
+          { "k": "Zoom", "v": "Zeiss LWZ 21–100 mm / T 2,9–3,9" },
+          { "k": "Pevné", "v": "11 mm / 2,0 · 14 mm / 2,8 · 85 mm / T 1,5" },
+          { "k": "Zoomy", "v": "18–36 mm / T 1,9 · 70–200 mm / T 2,9" }
+        ]
+      }
+    }
+  },
+  "arricam": {
+    "index": "Klasika",
+    "title": "ARRICAM 35 mm",
+    "badge": "Na film",
+    "text": "Klasická filmová kamera, kterou stále nabízíme. Sada pevných objektivů a zoom podle výběru.",
+    "alt": "Filmová kamera ARRICAM 35 mm"
+  },
+  "setups": {
+    "label": "Sestavy štábu",
+    "title": "Štáb na\n*míru*",
+    "intro": "Natáčecí den trvá do 10 hodin. Jsme plátci DPH.",
+    "items": [
+      {
+        "index": "Sestava 01",
+        "title": "Kameraman + asistent + ostřič",
+        "text": "Kompaktní kamerový tým pro reklamy, klipy a menší hrané projekty."
+      },
+      {
+        "index": "Sestava 02",
+        "title": "+ Zvukař",
+        "text": "Kamerový tým doplněný o zkušeného [zvukaře](page:soundCrew) s kompletním vybavením."
+      },
+      {
+        "index": "Sestava 03",
+        "title": "+ Zvukař + osvětlovači",
+        "badge": "Kompletní",
+        "text": "Plnohodnotný filmový štáb včetně osvětlovačů a světelného parku."
+      }
+    ]
+  },
+  "extras": {
+    "label": "Neostýchejte se zeptat",
+    "title": "Cokoli\nnavíc. *Zařídíme.*",
+    "items": [
+      "Jinou kameru podle vašeho výběru",
+      "Vícekamerové natáčení",
+      "Světelný park od 100 W Dedolightů po 12 kW HMI, Kinoflo, LED panely…",
+      "Životopisy členů štábu",
+      "Speciální kamery a zařízení: high speed do 1000 fps, podvodní boxy, 4K GoPro, dron…",
+      "Kamerovou jízdu, kamerový jeřáb, Steadicam, gimbal…",
+      "Jakékoli kombinace a požadavky na techniku",
+      "[Postprodukci](page:videoProduction) zajišťuje Fairfilm",
+      "Slevy pro nekomerční a zajímavé projekty",
+      "Štáb pro televizní pořady najdete na stránce [Televizní štáb](page:tvCrew)"
+    ]
+  },
+  "cta": {
+    "title": "Poptávka a *rezervace* filmového štábu.",
+    "lead": "Napište nám termín, lokaci a typ projektu. Sestavu a techniku doladíme společně."
+  }
+}

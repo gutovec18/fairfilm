@@ -1,6 +1,7 @@
 import { useInView } from 'motion/react'
 import { useRef } from 'react'
 import { brandClients, mediaClients, type Client } from '../../data/clients'
+import { useCommon } from '../../i18n/copy'
 import { cx, media } from '../../lib'
 import s from './LogoCarousel.module.scss'
 
@@ -24,7 +25,6 @@ function Row({ items, reverse, duration }: { items: Client[]; reverse?: boolean;
                   className={s.link}
                   title={c.name}
                   tabIndex={clone ? -1 : undefined}
-                  data-cursor="Web"
                 >
                   {logo}
                 </a>
@@ -43,8 +43,9 @@ function Row({ items, reverse, duration }: { items: Client[]; reverse?: boolean;
 export function LogoCarousel({ className }: { className?: string }) {
   const ref = useRef<HTMLDivElement>(null)
   const visible = useInView(ref, { margin: '100px' })
+  const t = useCommon()
   return (
-    <div ref={ref} className={cx(s.carousel, !visible && s.paused, className)} role="region" aria-label="Firmy, které nám důvěřují">
+    <div ref={ref} className={cx(s.carousel, !visible && s.paused, className)} role="region" aria-label={t.clientsLabel}>
       <Row items={mediaClients} duration={70} />
       <Row items={brandClients} duration={78} reverse />
     </div>

@@ -1,0 +1,60 @@
+{
+  "hero": {
+    "title": "The Fair\nFilm *School*",
+    "lead": "Courses, workshops and teaching. Story, camera, improvisation and personal development with a tutor who has fulfilled all his dreams with a camera."
+  },
+  "bio": {
+    "portraitAlt": "Portrait of Jiří Kairos Zeiner",
+    "badge": "Tutor · FAMU graduate",
+    "label": "Tutor",
+    "title": "Jiří Kairos\n*Zeiner*",
+    "body": "Film and television producer, director, cinematographer, poet, theatre improviser and Sahaja yogi. A graduate of FAMU. He shoots for broadcasters such as the BBC, Discovery Channel, National Geographic, FoxTV, NHK, MTV, ORF, ARTE and many more.\n\nOwner and CEO of Fairfilm. Many prominent figures have appeared in front of his lens, including great actors and winners of Oscars and other prestigious awards. His newly completed film **Milá Emo** is already winning over its first enchanted audiences at preview screenings.",
+    "quote": "I work gladly and passionately on knowledge and personal growth. And I pass on what can be passed on, and sometimes even what can't simply be passed on."
+  },
+  "workshops": {
+    "label": "Courses and workshops",
+    "title": "Learn to\n*tell stories*",
+    "intro": "Workshops take place at the [Fairfilm studio](page:studio), Dittrichova 11, Prague 2. Discounts for students.",
+    "items": {
+      "camera": {
+        "title": "In front of the camera, behind the camera",
+        "sub": "A workshop on natural body language and voice",
+        "text": "To give a balanced view from both in front of and behind the camera, a professional actor usually joins as a guest.",
+        "price": "CZK 2,800",
+        "note": "two four-hour workshops"
+      },
+      "story": {
+        "title": "Get to know the story",
+        "sub": "A half-day experiential workshop",
+        "text": "Our unconscious doesn't understand words; it understands stories. In a safe space, you will experience a story with all your senses. Ideal for aspiring writers, filmmakers, playwrights and bloggers. Also useful when preparing for art school entrance exams.",
+        "price": "CZK 2,200",
+        "note": "six-hour workshop"
+      },
+      "photo": {
+        "title": "Film and photograph effortlessly",
+        "sub": "A half-day workshop",
+        "text": "You will polish the basics, and your pictures can match professional work, sometimes even surpass it. Landscape, portrait, fine-art photography, social media, products.",
+        "price": "CZK 2,500",
+        "note": "six-hour workshop"
+      },
+      "improv": {
+        "title": "Improvisation course",
+        "sub": "with Jiří Kairos Zeiner",
+        "text": "Tailor-made improvisation exercises, from team building to the basics of theatre improv. Suitable for anyone who wants to work on themselves while having fun.",
+        "price": "On request",
+        "note": "also as team building"
+      },
+      "meditation": {
+        "title": "Sahaja Yoga meditation",
+        "sub": "with Jiří Kairos Zeiner",
+        "text": "Meditation that works, for everyone.",
+        "price": "Free",
+        "note": "as is tradition"
+      }
+    }
+  },
+  "cta": {
+    "title": "Sign up for a *workshop*.",
+    "lead": "Tell us which course interests you. We will send you dates and details."
+  }
+}

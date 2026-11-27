@@ -1,21 +1,117 @@
 {
-  "rewrites": [{ "source": "/(.*)", "destination": "/index.html" }],
   "headers": [
     {
       "source": "/assets/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/fonts/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
     },
     {
       "source": "/media/(.*)",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000, stale-while-revalidate=604800" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000, stale-while-revalidate=604800"
+        }
+      ]
     },
     {
       "source": "/favicon.png",
-      "headers": [{ "key": "Cache-Control", "value": "public, max-age=2592000" }]
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=2592000"
+        }
+      ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/produkce_film_tv_reklama/filmova-televizni-produkce.html",
+      "destination": "/produkce/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/video-produkce-praha/video-produkce-praha.html",
+      "destination": "/produkce/video-produkce/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/ai-designer-Zeiner-ai-design/ai-design.html",
+      "destination": "/produkce/ai-art/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/trikove-studio-greenscreen-praha/trikove-studio-bluescreen-praha.html",
+      "destination": "/produkce/atelier/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/filmovy-stab-praha-cr/filmovy-stab-praha-cr.html",
+      "destination": "/produkce/filmovy-stab/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/televizni-stab-nataceni-firemni-propagace/televizni-stab-nataceni-firemni-propagace.html",
+      "destination": "/produkce/televizni-stab/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/tv-zvukar/tv-zvukar-praha.html",
+      "destination": "/produkce/zvukari/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/kurzy-workshopy/",
+      "destination": "/produkce/akademie/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/kurzy-workshopy",
+      "destination": "/produkce/akademie/",
+      "permanent": true
+    },
+    {
+      "source": "/produkce_film_tv_reklama/kurzy-workshopy/index.html",
+      "destination": "/produkce/akademie/",
+      "permanent": true
+    },
+    {
+      "source": "/vyroba-firemni-videoprezentace-promo-video/videoprezentace-nataceni-vyroba-videa.html",
+      "destination": "/firemni-prezentace/",
+      "permanent": true
+    },
+    {
+      "source": "/nataceni-vyroba-reklamy-reklamniho-spotu/nataceni-vytvoreni-reklama-spot.html",
+      "destination": "/reklamni-spoty/",
+      "permanent": true
+    },
+    {
+      "source": "/Fairfilm_kontakt/",
+      "destination": "/kontakt/",
+      "permanent": true
+    },
+    {
+      "source": "/Fairfilm_kontakt",
+      "destination": "/kontakt/",
+      "permanent": true
+    },
+    {
+      "source": "/Fairfilm_kontakt/index.html",
+      "destination": "/kontakt/",
+      "permanent": true
     }
   ]
 }

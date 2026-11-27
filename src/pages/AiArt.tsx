@@ -1,13 +1,19 @@
 import { AnimatePresence, m } from 'motion/react'
 import { ChevronLeft, ChevronRight, X } from 'lucide-react'
-import { useCallback, useEffect, useState } from 'react'
+import { useCallback, useEffect, useRef, useState } from 'react'
+import cs from '../../content/cs/aiArt.json'
+import en from '../../content/en/aiArt.json'
+import { RichText } from '../components/Rich'
 import { CTA } from '../components/ui/CTA'
 import { PageHero } from '../components/ui/PageHero'
 import { Reveal } from '../components/ui/Reveal'
 import { SectionHead } from '../components/ui/SectionHead'
+import { defineCopy, useCopy } from '../i18n/copy'
 import { EASE_OUT, media } from '../lib'
 import s from './AiArt.module.scss'
 import p from './Page.module.scss'
+
+const copy = defineCopy(cs, en)
 
 const works = [
   'd3d2a48', '97c140e', '3d2ae55', 'a2bdfd7', '365ee9f', 'e1922f9', '6399502', 'b5bf21a',
@@ -17,31 +23,58 @@ const works = [
 ].map((id) => media(`ai/${id}.webp`))
 
 export function AiArt() {
+  const t = useCopy(copy)
   const [open, setOpen] = useState<number | null>(null)
+  const closeRef = useRef<HTMLButtonElement>(null)
+  const openerRef = useRef<HTMLElement | null>(null)
+  const num = (tpl: string, i: number) => tpl.replace('{n}', String(i + 1))
 
   const step = useCallback((d: number) => setOpen((o) => (o === null ? o : (o + d + works.length) % works.length)), [])
 
+  // Keyed on open/closed only (not on the image index): stepping through works must not re-run the
+  // focus handling, or focus jumps to "Close" after every "Next" and the next Enter closes the dialog.
+  const isOpen = open !== null
   useEffect(() => {
-    if (open === null) return
+    if (!isOpen) return
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') setOpen(null)
       if (e.key === 'ArrowRight') step(1)
       if (e.key === 'ArrowLeft') step(-1)
+      if (e.key === 'Tab') {
+        // keep focus inside the dialog
+        const btns = Array.from(document.querySelectorAll<HTMLElement>('[data-lightbox] button'))
+        if (!btns.length) return
+        const first = btns[0]
+        const last = btns[btns.length - 1]
+        const active = document.activeElement
+        if (!btns.includes(active as HTMLElement)) {
+          e.preventDefault()
+          first.focus()
+        } else if (e.shiftKey && active === first) {
+          e.preventDefault()
+          last.focus()
+        } else if (!e.shiftKey && active === last) {
+          e.preventDefault()
+          first.focus()
+        }
+      }
     }
     window.addEventListener('keydown', onKey)
+    closeRef.current?.focus()
+    const opener = openerRef.current
     document.documentElement.style.overflow = 'hidden'
     return () => {
       window.removeEventListener('keydown', onKey)
       document.documentElement.style.overflow = ''
+      opener?.focus()
     }
-  }, [open, step])
+  }, [isOpen, step])
 
   return (
     <>
       <PageHero
-        crumbs={[{ label: 'Produkce', to: '/produkce' }, { label: 'AI Art' }]}
-        title={'AI Art\n*Robofilosofie*'}
-        lead="Kreativní produkce na hraně filmu, designu a umělé inteligence. Vizuály, koncepty a příběhy, které by kamera sama nenatočila."
+        title={t.hero.title}
+        lead={t.hero.lead}
         video={media('video/clip-robot.mp4')}
         image={media('ai/d3d2a48.webp')}
       />
@@ -49,20 +82,26 @@ export function AiArt() {
       <section className={p.section} id="obsah">
         <div className="container">
           <SectionHead
-            label="Galerie"
-            title={'Stroje, které\n*přemýšlejí*'}
+            label={t.gallery.label}
+            title={t.gallery.title}
             intro={
               <p>
-                Série Robofilosofie zkoumá, co nás dělá lidmi, skrze tváře strojů. AI design využíváme v kampaních,
-                storyboardech, key visualech i jako součást hraných spotů.
+                <RichText text={t.gallery.intro} />
               </p>
             }
           />
           <div className={s.masonry}>
             {works.map((src, i) => (
               <Reveal key={src} delay={(i % 4) * 0.06} className={s.item}>
-                <button type="button" onClick={() => setOpen(i)} data-cursor="Zvětšit" aria-label={`Otevřít dílo ${i + 1}`}>
-                  <img src={src} alt={`Robofilosofie ${i + 1}`} loading="lazy" decoding="async" />
+                <button
+                  type="button"
+                  onClick={(e) => {
+                    openerRef.current = e.currentTarget
+                    setOpen(i)
+                  }}
+                  aria-label={num(t.gallery.openWork, i)}
+                >
+                  <img src={src} alt={num(t.gallery.workAlt, i)} loading="lazy" decoding="async" />
                   <span>{String(i + 1).padStart(2, '0')}</span>
                 </button>
               </Reveal>
@@ -71,7 +110,7 @@ export function AiArt() {
         </div>
       </section>
 
-      <CTA title="Máte nápad, který *kamera* sama nenatočí?" lead="Spojíme AI design s filmovým řemeslem, od konceptu po hotový spot." />
+      <CTA title={t.cta.title} lead={t.cta.lead} />
 
       <AnimatePresence>
         {open !== null && (
@@ -79,7 +118,8 @@ export function AiArt() {
             className={s.lightbox}
             role="dialog"
             aria-modal="true"
-            aria-label="Náhled díla"
+            aria-label={t.lightbox.label}
+            data-lightbox
             initial={{ opacity: 0 }}
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
@@ -89,7 +129,7 @@ export function AiArt() {
               <m.img
                 key={open}
                 src={works[open]}
-                alt=""
+                alt={num(t.gallery.workAlt, open)}
                 initial={{ opacity: 0, scale: 0.94 }}
                 animate={{ opacity: 1, scale: 1 }}
                 exit={{ opacity: 0, scale: 0.98 }}
@@ -97,7 +137,7 @@ export function AiArt() {
                 onClick={(e) => e.stopPropagation()}
               />
             </AnimatePresence>
-            <button type="button" className={s.close} onClick={() => setOpen(null)} aria-label="Zavřít">
+            <button ref={closeRef} type="button" className={s.close} onClick={() => setOpen(null)} aria-label={t.lightbox.close}>
               <X />
             </button>
             <button
@@ -107,7 +147,7 @@ export function AiArt() {
                 e.stopPropagation()
                 step(-1)
               }}
-              aria-label="Předchozí"
+              aria-label={t.lightbox.prev}
             >
               <ChevronLeft />
             </button>
@@ -118,7 +158,7 @@ export function AiArt() {
                 e.stopPropagation()
                 step(1)
               }}
-              aria-label="Další"
+              aria-label={t.lightbox.next}
             >
               <ChevronRight />
             </button>

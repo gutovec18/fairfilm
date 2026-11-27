@@ -41,10 +41,14 @@
   color: $ink;
 
   .eyebrow {
-    color: rgba($ink, 0.55);
+    color: rgba($ink, 0.7); // ≥ 4.5:1 on $paper at the eyebrow's small size (0.55 was ~4.3:1)
   }
 
   .intro {
     color: rgba($ink, 0.7);
   }
+}
+
+.link {
+  margin-top: 1.6rem;
 }

@@ -1,0 +1,138 @@
+{
+  "claim": "Videa, která pracují pro vás",
+  "skipLink": "Přeskočit na obsah",
+  "language": {
+    "current": "Čeština",
+    "other": "English",
+    "otherShort": "EN",
+    "otherLabel": "Tato stránka v angličtině"
+  },
+  "pages": {
+    "home": {
+      "label": "Úvod",
+      "note": "Filmová a video produkce"
+    },
+    "production": {
+      "label": "Produkce",
+      "note": "Showreel a ukázky"
+    },
+    "videoProduction": {
+      "label": "Videoprodukce",
+      "note": "Korporát, eventy, rozhovory"
+    },
+    "aiArt": {
+      "label": "AI Art",
+      "note": "Robofilosofie a AI design"
+    },
+    "studio": {
+      "label": "Ateliér",
+      "note": "Greenscreen studio Praha 2"
+    },
+    "filmCrew": {
+      "label": "Filmový štáb",
+      "note": "RED 8K, ARRI, Sony"
+    },
+    "tvCrew": {
+      "label": "Televizní štáb",
+      "note": "FS7, FX6, XDCAM"
+    },
+    "soundCrew": {
+      "label": "Zvukaři",
+      "note": "Film, TV a reklama"
+    },
+    "academy": {
+      "label": "Fairfilm akademie",
+      "note": "Kurzy a workshopy"
+    },
+    "corporate": {
+      "label": "Firemní prezentace",
+      "note": "B2B, veletrhy, employer branding"
+    },
+    "commercials": {
+      "label": "Reklamní spoty",
+      "note": "TV, online, sociální sítě"
+    },
+    "contact": {
+      "label": "Kontakt",
+      "note": "Nezávazná konzultace"
+    }
+  },
+  "header": {
+    "homeLabel": "Fairfilm, úvodní stránka",
+    "navLabel": "Hlavní navigace",
+    "mobileNavLabel": "Mobilní navigace",
+    "cta": "Konzultace",
+    "openMenu": "Otevřít menu",
+    "closeMenu": "Zavřít menu",
+    "megaKicker": "AV produkce",
+    "megaTitle": "Showreel a ukázky"
+  },
+  "breadcrumbLabel": "Drobečková navigace",
+  "footer": {
+    "about": "Filmová a video produkce z Prahy pro televize, značky i instituce po celém světě.",
+    "international": "International production · fairfilm.eu",
+    "contactHeading": "Kontakt",
+    "directorLabel": "Režisér",
+    "studioHeading": "Ateliér",
+    "billingHeading": "Fakturační adresa a sídlo",
+    "vatPayer": "Plátce DPH",
+    "navHeading": "Navigace",
+    "navLabel": "Mapa webu",
+    "copyright": "Obsah těchto stránek je chráněn autorským zákonem.",
+    "trademark": "je registrovaná obchodní značka.",
+    "rights": "Všechna práva vyhrazena.",
+    "toTop": "Nahoru",
+    "cookieSettings": "Nastavení cookies"
+  },
+  "cta": {
+    "eyebrow": "Konzultace zdarma",
+    "title": "Pojďme zjistit, co může *nové* *video* udělat pro vaši značku.",
+    "lead": "Nezávazná konzultace přímo s režisérem. Bez prostředníků, bez zbytečných nákladů a bez ztráty původní myšlenky.",
+    "primary": "Domluvit konzultaci",
+    "role": "Režisér · Producent · Absolvent FAMU",
+    "portraitAlt": "Režisér Jiří Kairos Zeiner"
+  },
+  "clientsLabel": "Firmy, které nám důvěřují",
+  "video": {
+    "play": "Přehrát",
+    "playVideo": "Přehrát video",
+    "ring": "Přehrát • Play • Přehrát • Play • ",
+    "pause": "Pauza",
+    "replay": "Přehrát znovu",
+    "loading": "Načítání",
+    "player": "Přehrávač",
+    "position": "Pozice videa",
+    "mute": "Ztlumit",
+    "unmute": "Zapnout zvuk",
+    "volume": "Hlasitost",
+    "fullscreen": "Celá obrazovka",
+    "exitFullscreen": "Ukončit celou obrazovku"
+  },
+  "backgroundVideo": {
+    "pause": "Pozastavit video na pozadí",
+    "play": "Přehrát video na pozadí"
+  },
+  "error": {
+    "text": "Stránku se nepodařilo načíst.",
+    "reload": "Načíst znovu"
+  },
+  "notFound": {
+    "title": "Stránka nenalezena | Fairfilm",
+    "description": "Stránka, kterou hledáte, neexistuje nebo byla přesunuta.",
+    "label": "404",
+    "heading": "Tahle scéna\nse *nenatočila*",
+    "lead": "Stránka, kterou hledáte, neexistuje nebo byla přesunuta.",
+    "back": "Zpět na úvod",
+    "contact": "Napište nám"
+  },
+  "redirect": {
+    "moved": "Stránka se přesunula na novou adresu:"
+  },
+  "consent": {
+    "label": "Souhlas s měřením návštěvnosti",
+    "title": "Měření návštěvnosti",
+    "text": "Rádi bychom měřili návštěvnost pomocí Google Analytics (cookies), abychom věděli, co na webu funguje. Volbu můžete kdykoli změnit v patičce.",
+    "accept": "Povolit",
+    "reject": "Odmítnout"
+  }
+}

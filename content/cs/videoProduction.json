@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "title": "Videoprodukce\n*Praha*",
+    "lead": "[Korporátní produkce](page:corporate), eventy, rozhovory a videa, která mají jasný cíl."
+  },
+  "intro": {
+    "statement": "Kreativní videoprodukce s bohatými zkušenostmi z výroby pořadů v *Evropě* a *Severní Americe*.",
+    "body": "Díky intenzivní spolupráci s mnoha zahraničními televizemi a velkými společnostmi můžeme nabídnout natáčení špičkovými technologiemi za velmi zajímavé ceny.\n\n**Vyzkoušejte naše služby.** Patříme k nejvyhledávanějším produkcím a s každým klientem jednáme přímo, bez prostředníků."
+  },
+  "formats": {
+    "label": "Formáty",
+    "title": "Co pro vás\n*natočíme*",
+    "tags": {
+      "presentation": "Firemní prezentace",
+      "companyVideo": "Výroba firemního videa",
+      "product": "Produktová videa",
+      "events": "Natáčení eventů",
+      "vr": "360 VR videa",
+      "videoPresentation": "Videoprezentace",
+      "corporate": "Korporátní video",
+      "spots": "Video spoty",
+      "interviews": "Natáčení rozhovorů a výpovědí"
+    },
+    "gallery": {
+      "corporate": "Korporátní video",
+      "events": "Konference a eventy",
+      "interviews": "Rozhovory",
+      "product": "Produktová videa",
+      "social": "Sociální sítě",
+      "promo": "Promo video"
+    }
+  },
+  "showreel": {
+    "label": "Showreel",
+    "title": "Podívejte se,\njak *pracujeme*",
+    "playerTitle": "Showreel Fairfilm",
+    "playerMeta": "Videoprodukce Praha"
+  },
+  "cta": {
+    "title": "Seznamte se s naším tajemstvím *nejlepšího* poměru cena/kvalita."
+  }
+}

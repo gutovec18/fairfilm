@@ -1,48 +1,53 @@
+import cs from '../../content/cs/tvCrew.json'
+import en from '../../content/en/tvCrew.json'
+import { RichText } from '../components/Rich'
 import { CTA } from '../components/ui/CTA'
 import { LogoCarousel } from '../components/ui/LogoCarousel'
 import { PageHero } from '../components/ui/PageHero'
 import { Reveal } from '../components/ui/Reveal'
 import { SectionHead } from '../components/ui/SectionHead'
+import { defineCopy, useCopy } from '../i18n/copy'
 import { cx, media } from '../lib'
 import { Card, Checks, GearCard } from './blocks'
 import s from './Page.module.scss'
 
+const copy = defineCopy(cs, en)
+
+const cameras = [
+  { key: 'fs7', img: 'tvstab-2' },
+  { key: 'z750', img: 'tvstab-1' },
+] as const satisfies readonly { key: keyof typeof cs.cameras.items; img: string }[]
+
 export function TvCrew() {
+  const t = useCopy(copy)
+
   return (
     <>
       <PageHero
-        crumbs={[{ label: 'Produkce', to: '/produkce' }, { label: 'Televizní štáb' }]}
-        title={'Televizní\n*štáb*'}
-        lead="Štáby pro televizní pořady a firemní prezentace. Kameramani a zvukaři jsou absolventi FAMU s praxí ve filmu a televizi."
+        title={t.hero.title}
+        lead={t.hero.lead}
         video={media('video/clip-interview.mp4')}
         image={media('img/svc-rozhovory.webp')}
       />
 
       <section className={s.section} id="obsah">
         <div className="container">
-          <SectionHead label="Kamery" title={'4K štáby\npro *televizi*'} />
+          <SectionHead label={t.cameras.label} title={t.cameras.title} />
           <div className={s.grid2}>
-            <GearCard
-              image={media('img/tvstab-2.webp')}
-              tag="Cinema style"
-              title="Sony FS7 / FX6"
-              text="Televizní štáb se 4K kamerou Sony FS7 nebo FX6."
-              specs={[
-                ['Formát', '4:4:4 · 2K, 4K, 6K, 8K'],
-                ['Optika', 'Sada pevných objektivů Zeiss, zoomy podle výběru'],
-              ]}
-            />
-            <GearCard
-              image={media('img/tvstab-1.webp')}
-              tag="Broadcast"
-              title="Sony PXW-Z750 XDCAM"
-              text="Televizní štáb se 4K kamerou PXW-Z750 XDCAM HD/4K."
-              specs={[
-                ['Formát', 'XDCAM HD / 4K'],
-                ['Optika', 'Sada pevných objektivů Zeiss, zoomy podle výběru'],
-              ]}
-              delay={0.08}
-            />
+            {cameras.map((cam, i) => {
+              const item = t.cameras.items[cam.key]
+              return (
+                <GearCard
+                  key={cam.key}
+                  image={media(`img/${cam.img}.webp`)}
+                  tag={item.tag}
+                  title={item.title}
+                  text={item.text}
+                  specs={item.specs.map((r) => [r.k, r.v])}
+                  delay={i * 0.08}
+                />
+              )
+            })}
           </div>
         </div>
       </section>
@@ -50,21 +55,14 @@ export function TvCrew() {
       <section className={cx(s.section, s.alt)}>
         <div className="container">
           <div className={s.grid2}>
-            <Card index="Štáb" title="Praxe ze světových televizí">
-              <p>
-                Naši kameramani a zvukaři jsou absolventi FAMU s praxí ve filmu a televizi. Natáčejí pro CNN, BBC, National
-                Geographic, Discovery Channel, CNBC, NHK, Starz, Českou televizi, Novu, Primu a mnoho dalších. Další profese
-                jsou obsazeny osvědčenými profesionály ve svých oborech.
-              </p>
+            <Card index={t.crew.index} title={t.crew.title}>
+              <p>{t.crew.text}</p>
             </Card>
-            <Card index="Zvuk" title="Vyzkoušeno v terénu" delay={0.08}>
+            <Card index={t.sound.index} title={t.sound.title} delay={0.08}>
               <p>
-                Zvukové vybavení značek Sennheiser, Neumann, Sound Devices je vyzkoušené v nejnáročnějších podmínkách. Každý
-                štáb má k dispozici kompletní sadu:
+                <RichText text={t.sound.text} />
               </p>
-              <Checks
-                items={['Směrový mikrofon (polopuška)', '2 bezdrátové mikroporty', 'Bezdrátový ruční mikrofon', 'Klasická „hendka“ + speciální mikrofony podle situace']}
-              />
+              <Checks items={t.sound.items} />
             </Card>
           </div>
         </div>
@@ -74,26 +72,14 @@ export function TvCrew() {
         <div className="container">
           <div className={s.split}>
             <div>
-              <SectionHead label="Neostýchejte se zeptat" title={'Na cokoliv\n*dalšího*'} align="stack" />
+              <SectionHead label={t.extras.label} title={t.extras.title} align="stack" />
               <Reveal>
-                <h3 className={s.h3}>Celková cena záleží na</h3>
-                <Checks items={['množství techniky a světelného parku', 'vzdálenosti natáčení', 'době a náročnosti natáčení']} />
+                <h3 className={s.h3}>{t.extras.priceTitle}</h3>
+                <Checks items={t.extras.priceItems} />
               </Reveal>
             </div>
             <Reveal delay={0.1}>
-              <Checks
-                items={[
-                  'Vícekamerové natáčení nebo speciální sestavu na přání',
-                  'Více kamerových štábů',
-                  'Specializované kameramany: letecký, podvodní, Steadicam operator…',
-                  'Rychloběžné, časosběrné a další trikové natáčení',
-                  'Světelný park od 100 W do 4 kW HMI',
-                  'Doprava 4+1, 5+1 nebo 8+1',
-                  'Životopis členů štábu',
-                  'Výhodnou nabídku pro sestřih a postprodukci',
-                  'Věrnostní slevy :-)',
-                ]}
-              />
+              <Checks items={t.extras.items.map((it, i) => <RichText key={i} text={it} />)} />
             </Reveal>
           </div>
         </div>
@@ -101,12 +87,12 @@ export function TvCrew() {
 
       <section className={cx(s.section, s.light)}>
         <div className="container">
-          <SectionHead label="Natáčeli jsme pro" tone="light" title={'Televize po\ncelém *světě*'} align="stack" />
+          <SectionHead label={t.clients.label} tone="light" title={t.clients.title} align="stack" />
         </div>
         <LogoCarousel />
       </section>
 
-      <CTA title="Potřebujete *štáb* na zítra?" lead="Zavolejte nebo napište. Dostupnost a sestavu vám potvrdíme během pár hodin." />
+      <CTA title={t.cta.title} lead={t.cta.lead} />
     </>
   )
 }

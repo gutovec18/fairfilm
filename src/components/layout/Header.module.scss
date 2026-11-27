@@ -49,8 +49,9 @@
   }
 }
 
+// Static on purpose: the mega panel rendered inside it is positioned against the header (.mega: inset 100% 0 auto)
 .hasMega {
-  position: relative;
+  position: static;
 }
 
 .link {
@@ -330,4 +331,35 @@
   display: grid;
   gap: 0.4rem;
   color: rgba($paper, 0.7);
+}
+
+// ---------- Language switch ----------
+.lang {
+  display: inline-grid;
+  place-items: center;
+  min-width: 46px;
+  height: 46px;
+  padding-inline: 0.6rem;
+  border-radius: 999px;
+  border: 1px solid $line-strong;
+  font-family: $font-mono;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+  color: rgba($paper, 0.85);
+  transition:
+    color 0.3s,
+    border-color 0.3s;
+
+  @include hover {
+    color: $brand;
+    border-color: $brand;
+  }
+}
+
+.mobileLang {
+  margin-top: 0.8rem;
+  font-family: $font-mono;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  color: $brand;
 }

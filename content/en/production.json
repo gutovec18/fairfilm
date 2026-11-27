@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "title": "AV *production*",
+    "lead": "Films, [commercials](page:commercials), documentaries, science and technology, [corporate presentations](page:corporate). End-to-end production, from script to final master."
+  },
+  "showreel": {
+    "label": "Showreel",
+    "title": "Drama, commercials,\ndocumentaries, *science*",
+    "intro": "A selection of our work for broadcasters, brands and institutions. For more samples and full-length versions, please [get in touch](page:contact).",
+    "playerTitle": "Showreel Fairfilm Prague",
+    "playerMeta": "Drama · Documentary · Commercial"
+  },
+  "emo": {
+    "label": "Feature film",
+    "title": "Milá *Emo*",
+    "intro": "A feature film produced by Fairfilm. Directed by Jiří Kairos Zeiner, a FAMU graduate and cinematographer for the BBC, Discovery Channel and National Geographic. At preview screenings, it is already winning over its first enchanted audiences.",
+    "playerTitle": "Milá Emo: Trailer",
+    "playerMeta": "Feature film",
+    "ringText": "Trailer • Milá Emo • Trailer • Milá Emo • "
+  },
+  "clients": {
+    "label": "Our clients",
+    "title": "Discover our secret\nto the *best* value\nfor money"
+  }
+}

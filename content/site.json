@@ -1,0 +1,33 @@
+{
+  "name": "Fairfilm",
+  "siteUrl": "https://www.fairfilm.cz",
+  "phone": "+420 775 600 230",
+  "phoneHref": "tel:+420775600230",
+  "email": "info@fairfilm.cz",
+  "directorEmail": "jiri@fairfilm.cz",
+  "director": "Jiří Kairos Zeiner",
+  "international": "https://www.fairfilm.eu/",
+  "studio": {
+    "label": "Fairfilm studio",
+    "lines": ["Dittrichova 11", "Praha 2, Nové Město"],
+    "streetAddress": "Dittrichova 11",
+    "addressLocality": "Praha 2",
+    "addressCountry": "CZ",
+    "mapQuery": "Dittrichova 11, Praha 2"
+  },
+  "billing": {
+    "lines": ["Mgr. Jiří Zeiner", "Tusarova 16", "Praha 7"]
+  },
+  "reelUrl": "https://www.fairfilm.eu/video/REEL-FAIRFILM-PRAGUE.mp4",
+  "trailerUrl": "https://www.fairfilm.cz/video/Mila-Emo_trailer_movie.mp4",
+  "ogImage": "/media/img/og-image.jpg",
+  "logo": "/media/brand/fairfilm-logo.png",
+  "copyrightSince": 2015,
+  "analytics": {
+    "ga4MeasurementId": ""
+  },
+  "contactForm": {
+    "endpoint": "",
+    "hiddenFields": {}
+  }
+}

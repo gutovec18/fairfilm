@@ -173,13 +173,42 @@ h4 {
   outline-offset: 3px;
 }
 
-// Custom cursor hides the native one on precise pointers
-@media (hover: hover) and (pointer: fine) {
-  body.has-cursor,
-  body.has-cursor a,
-  body.has-cursor button,
-  body.has-cursor [role='button'] {
-    cursor: none;
+// Skip link: first focusable element, visible only on keyboard focus
+.skip-link {
+  position: fixed;
+  left: 1rem;
+  top: 1rem;
+  z-index: 200;
+  padding: 0.7rem 1.1rem;
+  border-radius: 999px;
+  background: $brand;
+  color: $ink;
+  font-family: $font-mono;
+  font-size: 0.78rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  transform: translateY(-200%);
+  transition: transform 0.3s $ease-out;
+
+  &:focus {
+    transform: none;
+  }
+}
+
+main:focus {
+  outline: none;
+}
+
+// Links inside content text (rendered by <RichText>)
+.rich-link {
+  color: $brand;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.2em;
+  transition: color 0.3s;
+
+  @include hover {
+    color: $paper;
   }
 }
 
@@ -243,4 +272,10 @@ h4 {
     transition-duration: 0.001ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+// In-page anchors (#showreel, #postup…) stop below the fixed header. Not `scroll-padding` on <html>:
+// that insets the view timelines Motion uses for scroll-linked opacity and would start the hero half-faded.
+main [id] {
+  scroll-margin-top: $header-h + 16px;
 }

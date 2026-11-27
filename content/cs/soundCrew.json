@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "Zvukaři\npro film, TV\na *reklamu*",
+    "lead": "Filmový a televizní zvukař na volné noze. Zkušení profesionálové s praxí zejména u amerických, britských a německých televizních společností a produkcí."
+  },
+  "intro": {
+    "imageAlt": "Směrový mikrofon s ochranou proti větru",
+    "label": "Zvuk, který se nedá přehlédnout",
+    "title": "Dobrý obraz\npotřebuje *skvělý*\nzvuk",
+    "text": "Sound Devices, Sennheiser, Sanken. Vybavení vyzkoušené pro světové televize, od rozhovorů v kanceláři po natáčení pod vodou. Zvukaře rádi doplníme o [televizní](page:tvCrew) nebo [filmový štáb](page:filmCrew)."
+  },
+  "setups": {
+    "label": "Sestavy",
+    "title": "Vyberte si\n*sestavu*",
+    "intro": "Cena je uvedena bez 21% DPH.",
+    "tv": {
+      "index": "Sestava 01",
+      "title": "Zvukař s vybavením pro TV a corporate",
+      "price": { "value": "8 600 Kč", "note": "natáčecí den" },
+      "items": [
+        "8stopý rekordér a mixér Sound Devices MixPre II",
+        "Polopušky MKH 8060, MKH 8050, MKH 416 U3",
+        "3 sady bezdrátových mikroportů Sennheiser SK/EK 2000 nebo ekvivalent",
+        "Mikrofony Sanken COS 11 a Sennheiser",
+        "Dvoukanálový odposlech pro režiséra",
+        "Stereo mic kit",
+        "Stereo set pro natáčení pod vodou (hydrofon)",
+        "Stereo geofon · 5.1 biofon"
+      ],
+      "note": "Dalších 5 sad mikroportů k dispozici po 600 Kč za sadu. Při menším množství techniky je možná sleva."
+    },
+    "film": {
+      "index": "Sestava 02",
+      "title": "Zvukař pro hrané filmy a TV spoty",
+      "badge": "Film",
+      "price": { "value": "Dle vybavení", "note": "na dotaz" },
+      "text": "Kompletní zvukové řešení pro hraný film a reklamu. K dispozici:",
+      "items": ["Mikrofonisté", "Další vybavení podle vašich požadavků", "Podporujeme neziskové projekty a startupy"]
+    },
+    "note": "Natáčecí den se počítá do 10 hodin včetně dopravy na plac. Přesčasy 800 Kč za hodinu."
+  },
+  "cta": {
+    "title": "Rezervujte si *zvukaře* na svůj projekt.",
+    "lead": "Napište nám termín, lokaci a typ projektu. Vybavení a sestavu doladíme společně."
+  }
+}

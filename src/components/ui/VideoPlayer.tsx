@@ -9,6 +9,8 @@ import {
   type KeyboardEvent,
   type PointerEvent as RPointerEvent,
 } from 'react'
+import { currentPath, track } from '../../analytics/track'
+import { useCommon } from '../../i18n/copy'
 import { EASE_OUT, cx } from '../../lib'
 import s from './VideoPlayer.module.scss'
 
@@ -18,6 +20,7 @@ type Props = {
   title: string
   /** Small mono caption in the top bar, e.g. "Drama · Documentary" */
   meta?: string
+  /** Text running around the play button. Default: common.json → video.ring */
   ringText?: string
   className?: string
 }
@@ -33,9 +36,11 @@ const tc = (t: number) => {
 /**
  * Poster-first player: nothing heavy is downloaded until the visitor presses play.
  * Then a fully custom control layer takes over (no native browser chrome).
+ * The poster is a plain link to the video file, so it still plays (in the browser's own player) without JS.
  */
-export function VideoPlayer({ src, poster, title, meta, ringText = 'Přehrát • Play • Přehrát • Play • ', className }: Props) {
+export function VideoPlayer({ src, poster, title, meta, ringText, className }: Props) {
   const [started, setStarted] = useState(false)
+  const t = useCommon()
   const ringId = `ring-${useId().replace(/[^\w-]/g, '')}`
 
   return (
@@ -46,13 +51,16 @@ export function VideoPlayer({ src, poster, title, meta, ringText = 'Přehrát �
             <Player src={src} poster={poster} title={title} meta={meta} />
           </m.div>
         ) : (
-          <m.button
+          <m.a
             key="poster"
-            type="button"
+            href={src}
             className={s.poster}
-            onClick={() => setStarted(true)}
-            data-cursor="Přehrát"
-            aria-label={`Přehrát: ${title}`}
+            onClick={(e) => {
+              e.preventDefault()
+              setStarted(true)
+              track('video_start', { video_title: title, video_url: src, video_provider: 'self', page_path: currentPath() })
+            }}
+            aria-label={`${t.video.playVideo}: ${title}`}
             exit={{ opacity: 0, scale: 1.04 }}
             transition={{ duration: 0.5, ease: EASE_OUT }}
           >
@@ -70,14 +78,14 @@ export function VideoPlayer({ src, poster, title, meta, ringText = 'Přehrát �
                   <path id={ringId} d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0" />
                 </defs>
                 <text>
-                  <textPath href={`#${ringId}`}>{ringText}</textPath>
+                  <textPath href={`#${ringId}`}>{ringText ?? t.video.ring}</textPath>
                 </text>
               </svg>
               <span className={s.playBtn}>
                 <Play size={26} fill="currentColor" />
               </span>
             </span>
-          </m.button>
+          </m.a>
         )}
       </AnimatePresence>
     </div>
@@ -87,6 +95,8 @@ export function VideoPlayer({ src, poster, title, meta, ringText = 'Přehrát �
 /* ------------------------------------------------------------------ */
 
 function Player({ src, poster, title, meta }: { src: string; poster: string; title: string; meta?: string }) {
+  const c = useCommon()
+  const t = c.video
   const wrap = useRef<HTMLDivElement>(null)
   const video = useRef<HTMLVideoElement>(null)
   const track = useRef<HTMLDivElement>(null)
@@ -95,6 +105,7 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
 
   const [playing, setPlaying] = useState(false)
   const [duration, setDuration] = useState(0)
+  const [time, setTime] = useState(0) // coarse (timeupdate, ~4 Hz): for the slider's ARIA values only
   const [muted, setMuted] = useState(false)
   const [volume, setVolume] = useState(1)
   const [waiting, setWaiting] = useState(true)
@@ -124,6 +135,11 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
     raf = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(raf)
   }, [progress, buffered])
+
+  // The poster link that started playback is gone: keep keyboard focus on the player (its shortcuts live here)
+  useEffect(() => {
+    wrap.current?.focus({ preventScroll: true })
+  }, [])
 
   useEffect(() => {
     const onFs = () => setFullscreen(document.fullscreenElement === wrap.current)
@@ -224,7 +240,7 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
       onKeyDown={onKey}
       tabIndex={0}
       role="region"
-      aria-label={`Přehrávač: ${title}`}
+      aria-label={`${t.player}: ${title}`}
     >
       <video
         ref={video}
@@ -250,11 +266,11 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
         onPlaying={() => setWaiting(false)}
         onCanPlay={() => setWaiting(false)}
         onLoadedMetadata={(e) => setDuration(e.currentTarget.duration)}
+        onTimeUpdate={(e) => setTime(e.currentTarget.currentTime)}
         onVolumeChange={(e) => {
           setMuted(e.currentTarget.muted)
           setVolume(e.currentTarget.volume)
         }}
-        data-cursor={playing ? 'Pauza' : 'Přehrát'}
       />
 
       {/* center states */}
@@ -273,10 +289,10 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
           </m.span>
         )}
       </AnimatePresence>
-      {waiting && !ended && <span className={s.spinner} aria-label="Načítání" />}
+      {waiting && !ended && <span className={s.spinner} aria-label={t.loading} />}
       {ended && (
         <button type="button" className={s.replay} onClick={toggle}>
-          <RotateCcw size={22} /> Přehrát znovu
+          <RotateCcw size={22} /> {t.replay}
         </button>
       )}
 
@@ -300,11 +316,11 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
           onPointerLeave={() => !scrubbing && setHover(null)}
           role="slider"
           tabIndex={0}
-          aria-label="Pozice videa"
+          aria-label={t.position}
           aria-valuemin={0}
           aria-valuemax={Math.round(duration)}
-          aria-valuenow={Math.round((video.current?.currentTime ?? 0))}
-          aria-valuetext={tc(video.current?.currentTime ?? 0)}
+          aria-valuenow={Math.round(time)}
+          aria-valuetext={tc(time)}
         >
           <div className={s.rail}>
             <m.i className={s.buffered} style={{ scaleX: buffered }} />
@@ -319,12 +335,12 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
         </div>
 
         <div className={s.row}>
-          <button type="button" className={s.btn} onClick={toggle} aria-label={playing ? 'Pauza' : 'Přehrát'}>
+          <button type="button" className={s.btn} onClick={toggle} aria-label={playing ? t.pause : t.play}>
             {playing ? <Pause size={18} fill="currentColor" /> : <Play size={18} fill="currentColor" />}
           </button>
 
           <div className={s.volume}>
-            <button type="button" className={s.btn} onClick={toggleMute} aria-label={muted ? 'Zapnout zvuk' : 'Ztlumit'}>
+            <button type="button" className={s.btn} onClick={toggleMute} aria-label={muted ? t.unmute : t.mute}>
               {muted || volume === 0 ? <VolumeX size={18} /> : <Volume2 size={18} />}
             </button>
             <input
@@ -339,7 +355,7 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
                 v.volume = Number(e.target.value)
                 v.muted = v.volume === 0
               }}
-              aria-label="Hlasitost"
+              aria-label={t.volume}
               style={{ ['--vol' as string]: `${(muted ? 0 : volume) * 100}%` }}
             />
           </div>
@@ -353,7 +369,7 @@ function Player({ src, poster, title, meta }: { src: string; poster: string; tit
           <span className={s.spacer} />
           <span className={s.badge}>25 FPS</span>
 
-          <button type="button" className={s.btn} onClick={toggleFullscreen} aria-label={fullscreen ? 'Ukončit celou obrazovku' : 'Celá obrazovka'}>
+          <button type="button" className={s.btn} onClick={toggleFullscreen} aria-label={fullscreen ? t.exitFullscreen : t.fullscreen}>
             {fullscreen ? <Minimize size={18} /> : <Maximize size={18} />}
           </button>
         </div>

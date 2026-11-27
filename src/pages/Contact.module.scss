@@ -1,3 +1,5 @@
+$error: #ff7b7b;
+
 .section {
   @include section-pad;
 }
@@ -126,13 +128,12 @@
     color: $brand;
   }
 
-  em {
-    display: block;
-    margin-top: 0.4rem;
-    font-style: normal;
-    font-size: 0.8rem;
-    color: #ff6b6b;
-  }
+}
+
+.fieldError {
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  color: $error;
 }
 
 .lineFx {
@@ -156,7 +157,7 @@
 .invalid {
   input,
   textarea {
-    border-bottom-color: #ff6b6b;
+    border-bottom-color: $error;
   }
 }
 
@@ -168,10 +169,49 @@
   gap: 1rem;
   margin-top: 0.6rem;
 
-  p {
-    font-size: 0.8rem;
-    color: $muted;
+}
+
+.notes {
+  display: grid;
+  gap: 0.3rem;
+  max-width: 34rem;
+  font-size: 0.8rem;
+  color: $muted;
+}
+
+// Spam trap: off-screen, not focusable, hidden from assistive tech
+.trap {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.error {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.4rem 0.7rem;
+  align-items: start;
+  padding: 1rem 1.2rem;
+  border-radius: 14px;
+  border: 1px solid rgba($error, 0.45);
+  background: rgba($error, 0.08);
+  color: $paper;
+  font-size: 0.92rem;
+
+  svg {
+    margin-top: 0.2rem;
+    color: $error;
   }
+}
+
+.errorLink {
+  grid-column: 2;
+  width: fit-content;
+  color: $brand;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .success {
@@ -189,8 +229,22 @@
     color: rgba($paper, 0.75);
   }
 
+  h2:focus {
+    outline: none;
+  }
+
   a {
     color: $brand;
+  }
+}
+
+.successActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+
+  a {
+    color: $ink;
   }
 }
 
@@ -231,11 +285,27 @@
 }
 
 .cardLabel {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: 0.5rem;
   @include eyebrow;
   color: $brand;
+}
+
+.cardLabelGap {
+  margin-top: 1rem;
+}
+
+.card address {
+  display: grid;
+  font-style: normal;
+}
+
+.mapLink {
+  margin-top: 0.2rem;
+  color: $brand;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
 }
 
 .big {
@@ -273,6 +343,52 @@
     border: 0;
     border-radius: 18px;
     filter: grayscale(1) invert(0.92) contrast(0.9) hue-rotate(180deg);
+  }
+}
+
+// Click-to-load placeholder: a quiet street-grid pattern, no third-party request until asked
+.mapFacade {
+  @include cover;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.8rem;
+  padding: 1.5rem;
+  border-radius: 18px;
+  border: 1px solid $line;
+  text-align: center;
+  color: $muted;
+  font-size: 0.85rem;
+  background:
+    radial-gradient(circle at 50% 50%, rgba($brand, 0.14), transparent 55%),
+    repeating-linear-gradient(28deg, transparent 0 46px, rgba($paper, 0.05) 46px 48px),
+    repeating-linear-gradient(-62deg, transparent 0 70px, rgba($paper, 0.04) 70px 73px),
+    $ink-3;
+
+  a {
+    color: $paper;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+
+    @include hover {
+      color: $brand;
+    }
+  }
+}
+
+.mapBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.8rem 1.3rem;
+  border-radius: 999px;
+  background: $paper;
+  color: $ink;
+  font-weight: 600;
+  transition: background 0.3s;
+
+  @include hover {
+    background: $brand;
   }
 }
 

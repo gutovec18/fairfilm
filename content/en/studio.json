@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Stage and\n*green-screen* studio",
+    "lead": "Green-screen, blue-screen, podcast and TV studio in central Prague. Fully equipped for TV shows, films, commercials, music videos and presentations."
+  },
+  "facts": [
+    { "value": "3 m", "label": "backdrop height" },
+    { "value": "4–6 m", "label": "backdrop width" },
+    { "value": "10 m", "label": "shooting space in front of the backdrop, plus facilities" },
+    { "value": "5 kW", "label": "Fresnel · LED 5600 K / Tungsten 3200 K · flicker-free" }
+  ],
+  "intro": {
+    "statement": "VFX stage · green screen · blue screen · *podcast studio*",
+    "body": "The studio will be rigged and lit by the cinematographer **the day before**. On your shooting day you can focus on the actors and the shoot itself.\n\nOur specialist cinematographer knows the studio inside out, having designed it himself. He prepares everything to your requirements and can operate the lighting too, so there is no need to pay for lighting technicians."
+  },
+  "gear": {
+    "label": "Equipment packages",
+    "title": "Our three\n*most popular*\npackages",
+    "intro": "VAT at 21% will be added to all prices. We can supply a [sound recordist](page:soundCrew) with kit, subject to availability.",
+    "items": {
+      "red": {
+        "tag": "01 · Film & commercials",
+        "title": "RED Epic 6K",
+        "text": "A pre-lit green-screen studio with facilities for film and commercials, up to 6K with 4:4:4 sampling.",
+        "specs": [
+          { "k": "Resolution", "v": "6144 × 3160, 4:4:4, REDRAW" },
+          { "k": "Lenses", "v": "ZEISS LWZ3 21–100 zoom, Zeiss CP.3 set" },
+          { "k": "Grip", "v": "Sachtler tripod, camera dolly" },
+          { "k": "Monitor", "v": "Calibrated 22″" },
+          { "k": "Crew", "v": "Lighting cameraman / DOP" }
+        ],
+        "price": { "value": "CZK 19,000", "note": "per shooting day" }
+      },
+      "alexa": {
+        "tag": "02 · Film & commercials",
+        "title": "ARRI Alexa",
+        "text": "A pre-lit green-screen studio with facilities for film and commercials, with an ARRI Alexa configured to your requirements.",
+        "specs": [
+          { "k": "Format", "v": "ProRes HQ, ARRIRAW" },
+          { "k": "Lenses", "v": "Set of prime lenses on request" },
+          { "k": "Crew", "v": "Lighting cameraman / DOP" }
+        ],
+        "price": { "value": "On request", "note": "current price" }
+      },
+      "fs7": {
+        "tag": "03 · TV · streaming · presentations",
+        "title": "Sony PXW-FS7 4K",
+        "text": "Cinema-quality green-screen filming, TV production, corporate presentations, online streaming and livestreaming.",
+        "specs": [
+          { "k": "Resolution", "v": "4096 × 2160, 4:2:2, 1–60 fps (HD 120 fps)" },
+          { "k": "Format", "v": "DNG, LVG, ProRes HQ, MPEG" },
+          { "k": "Lenses", "v": "ZEISS LWZ3 21–100 zoom, Zeiss CP.3" },
+          { "k": "Grip", "v": "Sachtler tripod, camera dolly" }
+        ],
+        "price": { "value": "On request", "note": "current price" }
+      }
+    },
+    "sound": "[Sound recordist](page:soundCrew) with kit: 4-channel mixer, MKH 416, Sennheiser SK/EK 2000 wireless lavalier set, plus a set of standard and concealed microphones."
+  },
+  "benefits": {
+    "label": "Benefits",
+    "title": "Why shoot\n*with us*",
+    "keying": {
+      "index": "Keying",
+      "title": "A clean backdrop",
+      "items": [
+        "10 m from the backdrop, 3 m high, 4–6 m wide",
+        "Excellent keying backdrop with minimal spill",
+        "Live green key for 4K and HD",
+        "Virtual studio, blue screen, green screen, luma key",
+        "Backdrops in a range of colours"
+      ]
+    },
+    "tech": {
+      "index": "Equipment",
+      "title": "Post and lighting",
+      "items": [
+        "Extensive lighting kit: Fresnel 5 kW, 2 kW, 1 kW, ARRI 300 W, Dedolight 100 W",
+        "VFX with Fusion, Motion and FCPX on Mac Studio and iMac 5K",
+        "Calibrated 24″ Eizo monitor",
+        "Ikegami reference TV monitor",
+        "Two types of teleprompter"
+      ]
+    },
+    "facilities": {
+      "index": "Facilities",
+      "title": "Multi-purpose spaces",
+      "items": ["Internet", "Make-up room and changing room", "Shower", "Kitchenette and refreshments", "Comfortable seating area"]
+    }
+  },
+  "analog": {
+    "imageAlt": "A figure in front of a glowing patterned backdrop, a still from a shoot",
+    "label": "Darkroom and photo studio",
+    "title": "Analogue\nisn't *dead*",
+    "body": "35 mm, 6×6, 6×7 and 6×9 film. Black-and-white film developing and photographic enlarging in a fully equipped 5 × 2.2 m darkroom. Price by agreement, depending on the materials used.\n\nLessons with an experienced tutor, a FAMU graduate or lecturer. After an induction, and by arrangement, you can also work independently. A photo studio with continuous lights, flash and props is also available. You will find our courses at the [Fairfilm Academy](page:academy)."
+  },
+  "cta": {
+    "title": "Book the *studio* for your shooting day.",
+    "lead": "Get in touch with your dates and requirements. We will rig and light everything in advance."
+  }
+}

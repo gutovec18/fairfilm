@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "title": "How can\nwe *help*?",
+    "lead": "Call or write to us for a budget and information. The consultation is free of obligation and you speak directly with the director."
+  },
+  "form": {
+    "label": "Enquiry form",
+    "interest": {
+      "legend": "I'm interested in",
+      "options": {
+        "commercial": "A commercial",
+        "corporate": "Corporate video",
+        "event": "Event filming",
+        "rental": "Studio / crew hire",
+        "personalWorkshop": "Personal development workshop",
+        "teamWorkshop": "Team-building workshop"
+      }
+    },
+    "fields": {
+      "name": "Your name",
+      "email": "Email",
+      "phone": "Phone",
+      "company": "Company",
+      "message": "Details"
+    },
+    "requiredNote": "Fields marked * are required.",
+    "errors": {
+      "name": "Please enter your name.",
+      "email": "Please enter a valid email address."
+    },
+    "privacy": "Your details will be handled in accordance with the GDPR. We also attach where you came to our site from (e.g. a search engine or a campaign).",
+    "submit": "Send enquiry",
+    "sending": "Sending…",
+    "honeypot": "Leave this field empty"
+  },
+  "sent": {
+    "title": "Thank you!",
+    "text": "Your enquiry has reached us. We will get back to you as soon as possible.",
+    "again": "New message"
+  },
+  "mailto": {
+    "title": "One more step",
+    "text": "We have opened your email app with a prepared message. Your enquiry reaches us once you send it from there. If the app did not open, write to us directly at {email}.",
+    "retry": "Open the message again",
+    "again": "Back to the form"
+  },
+  "error": {
+    "text": "Your message could not be sent. Please try again, or send it to us by email.",
+    "mailto": "Send by email"
+  },
+  "message": {
+    "subject": "Enquiry: {interest}",
+    "name": "Name",
+    "email": "Email",
+    "phone": "Phone",
+    "company": "Company",
+    "interest": "Interested in",
+    "sourceHeading": "Visit source",
+    "campaign": "Campaign (UTM)",
+    "adClick": "Ad click",
+    "referrer": "Referring site",
+    "direct": "none (direct visit)",
+    "landing": "Landing page",
+    "formFrom": "Form opened from",
+    "formFromDirect": "the form page itself",
+    "language": "Site language"
+  },
+  "side": {
+    "phone": "Phone",
+    "email": "Email",
+    "director": "Director"
+  },
+  "map": {
+    "title": "Map",
+    "show": "Show map",
+    "note": "The map is loaded from Google Maps.",
+    "open": "Open in Google Maps"
+  }
+}

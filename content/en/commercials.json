@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Commercials\nstraight from\n*filmmakers*",
+    "imageAlt": "A Fairfilm cameraman filming a Wolt courier on the bank of the Vltava, with Charles Bridge behind",
+    "lead": "Commercials for TV, online campaigns, social media and corporate communications. A strong story. A clear goal. Real marketing impact."
+  },
+  "onSet": {
+    "caption": "On set in Prague, filming a commercial for Wolt."
+  },
+  "intro": {
+    "statement": "A commercial of *cinematic* quality? At Fairfilm you work directly with the director and the production team.",
+    "body": "**No middlemen, no unnecessary costs and no loss of the original idea.**\n\nToday, a good idea sells better than an expensive production. The key is the right approach and the storytelling. Current technology makes producing a commercial much simpler, and that is reflected in the final price."
+  },
+  "audience": {
+    "label": "Who it's for",
+    "title": "For companies that…",
+    "items": [
+      "want professional advertising without agency budgets",
+      "need fast, direct decision-making",
+      "are looking for cinematic quality and strategic thinking",
+      "want control over the result"
+    ]
+  },
+  "benefits": {
+    "label": "What you get",
+    "title": "With Fairfilm you get",
+    "items": [
+      "direct contact with the filmmakers",
+      "creative concept and production under one roof",
+      "efficient use of your budget",
+      "a commercial ready for TV and online"
+    ]
+  },
+  "process": {
+    "label": "How a commercial is made",
+    "title": "From first idea\nto *launch*",
+    "intro": "Every project is different, but the process stays simple and transparent. Together we define the goal of the commercial, the target audience and how the spot will be used.",
+    "steps": [
+      { "title": "Initial consultation", "text": "In a no-obligation conversation, we clarify the project's goal, the target audience and how the video will be used. We help define what the video really needs to achieve." },
+      { "title": "Concept and proposed solution", "text": "We propose the creative direction, the storytelling style and the structure of the message. We then draw up a script and a production plan to fit your budget and strategy." },
+      { "title": "Production and shooting", "text": "We handle the entire production: crew, equipment, locations and directing on set. The process is organised to keep the demands on your team to a minimum." },
+      { "title": "Post-production", "text": "Editing, sound, colour grading and the final fine-tuning of emotion and pace. We consult with you throughout, so the result meets your expectations." },
+      { "title": "Ready to use", "text": "We deliver video optimised for the web, social media, campaigns and presentations. We also advise on how to get the most out of the content." }
+    ]
+  },
+  "channels": {
+    "label": "Where your commercial can run",
+    "title": "Not just\non *television*",
+    "intro": "A commercial no longer lives on television alone; it works across your entire marketing mix.",
+    "items": {
+      "online": "Online campaigns and social media",
+      "youtube": "YouTube and LinkedIn marketing",
+      "tv": "Television and HbbTV",
+      "cinema": "Cinemas and event presentations",
+      "screens": "Screens and digital media"
+    }
+  },
+  "why": {
+    "label": "Why work directly with Fairfilm",
+    "title": "Agencies separate\nstrategy and production.\n*We* bring them together.",
+    "priceTitle": "What a commercial costs",
+    "priceText": "[Ask us for an up-to-date price](page:contact) based on our model script. Discover our secret to the best value for money."
+  },
+  "cta": {
+    "title": "Have an idea for a *commercial*?",
+    "lead": "We are happy to discuss the options with you, with no obligation, and propose a solution."
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "hero": {
+    "title": "Corporate\n*video*",
+    "lead": "You know what your company can do. We will help you show it in a way that even people who don't know you yet will understand."
+  },
+  "questions": {
+    "label": "Sound familiar?",
+    "title": "Three questions\nto *start with*",
+    "items": [
+      "Do you have a great product or service that more customers should know about?",
+      "Would you like a narrated explainer video for a newly launched service or product line?",
+      "Do you want to beat competitors whose products are weaker than yours but who present them better?"
+    ],
+    "answer": "If you nodded at least once, you are in the right place. Products as good as yours deserve a presentation that is just as good. And that is exactly what we will film for you."
+  },
+  "value": {
+    "label": "What a video does for you",
+    "statement": "A presentation video is one of the *most effective* tools in marketing communications.",
+    "body": "Customers decide quickly. In a few minutes they need to understand what you offer, what makes it good and why they should buy it from you. A video tells them clearly and convincingly, whether they watch it on your website, at a trade fair or in a sales meeting.\n\n**Let our team tell your company's unique story.**",
+    "benefits": {
+      "explain": {
+        "title": "It does the explaining",
+        "text": "A new service, a complex product or a whole product line: the video presents it clearly and in an order that makes sense. Any time, to anyone."
+      },
+      "everywhere": {
+        "title": "One shoot, many uses",
+        "text": "We deliver the finished video in different formats: for your website, YouTube, social media, trade fairs, presentations and sales meetings."
+      },
+      "quality": {
+        "title": "It shows you at your best",
+        "text": "We shoot on the same equipment as feature films and commercials for global brands. Your product deserves the same care."
+      },
+      "languages": {
+        "title": "It speaks your customers' language",
+        "text": "We prepare language versions with subtitles or dubbing, so the video works in foreign markets too."
+      }
+    },
+    "cta": "Discuss my project"
+  },
+  "categories": {
+    "label": "Industries and formats",
+    "title": "Whatever\nyou *do*",
+    "intro": "We film in factories, laboratories, offices and at conferences. The industry matters less than what the video needs to tell your customers.",
+    "items": {
+      "science": "Science",
+      "technology": "Technology",
+      "automotive": "Automotive",
+      "industry": "Industry",
+      "presentation": "Presentation video",
+      "corporate": "Corporate video",
+      "product": "Product video",
+      "company": "Company presentation",
+      "interviews": "Interviews",
+      "events": "Conferences and events",
+      "nonprofit": "Non-profit organisations",
+      "social": "Social media",
+      "promo": "Promo video"
+    }
+  },
+  "showreel": {
+    "label": "Our work",
+    "title": "See how\nwe *work*",
+    "intro": "We shoot for the BBC, Discovery Channel and National Geographic, and we bring the same care to corporate videos. Draw on our experience producing presentations for prestigious Czech and, above all, multinational companies.",
+    "playerTitle": "Showreel Fairfilm",
+    "playerMeta": "Science · Technology · Industry"
+  },
+  "references": {
+    "label": "Clients",
+    "title": "These companies\nhave *trusted* us",
+    "intro": "Choose us too."
+  },
+  "process": {
+    "label": "How a corporate video is made",
+    "title": "Eight steps\nto a *finished* video",
+    "intro": "No surprises. At every stage you know what is happening, how long it will take and what we will need from you.",
+    "steps": [
+      {
+        "title": "No-obligation enquiry",
+        "text": "Even if you are only just considering a corporate video, let us know as early as possible. More time often does more for the result than a bigger budget."
+      },
+      {
+        "title": "Script",
+        "text": "We study your subject and agree an outline script, then refine the budget and the shooting schedule. Graphics are created in parallel with the shoot. A good script usually takes 1–2 weeks."
+      },
+      {
+        "title": "Filming at your company",
+        "text": "Usually a matter of one or two days. We recommend having new outfits ready for your staff and making sure the selected work areas and offices are prepared."
+      },
+      {
+        "title": "Rough cut",
+        "text": "The first rough offline cut usually follows within a week of the shoot. You can then schedule a first screening or send the video back to us with your comments."
+      },
+      {
+        "title": "Graphics and visual effects",
+        "text": "Once the offline cut is approved, we finish the graphics in final quality (3–10 days). Two rounds of changes are included in the price; allow three days for each."
+      },
+      {
+        "title": "Final approval",
+        "text": "Final sound mix and delivery in various formats: for YouTube, social media, trade fairs, presentations and sales meetings."
+      },
+      {
+        "title": "Language versions",
+        "text": "Preparing on-screen texts and the voice-over script early makes language versions much faster. Translation and dubbing take about a week."
+      },
+      {
+        "title": "Price",
+        "text": "We calculate the price from the script, based on the number of shooting days, the complexity of the shoot and the desired look. [Ask us for a quote](page:contact)."
+      }
+    ]
+  },
+  "faq": {
+    "label": "What clients ask us",
+    "title": "Questions you're\n*probably* asking",
+    "items": [
+      {
+        "q": "How much will it cost?",
+        "a": "We calculate the price from the script: based on the number of shooting days, the complexity of the shoot and the desired look of the video. We refine the budget together with the script, before any filming starts. Two rounds of changes are included."
+      },
+      {
+        "q": "How much of our time will the shoot take?",
+        "a": "Filming at your company usually takes one or two days. The script typically takes 1–2 weeks, and you will usually have the first rough cut within a week of the shoot."
+      },
+      {
+        "q": "What if we don't know what to put in the video?",
+        "a": "That is quite normal. First we get to know your company and its products, then we agree an outline script together. We help you clarify what the video really needs to achieve."
+      },
+      {
+        "q": "Who will we be dealing with?",
+        "a": "The director, directly. No middlemen, no unnecessary costs and no loss of the original idea."
+      },
+      {
+        "q": "Can you produce foreign-language versions?",
+        "a": "Yes. If the on-screen texts and voice-over script are prepared early, language versions are much faster to produce. Translation and dubbing take about a week."
+      },
+      {
+        "q": "When should we get in touch?",
+        "a": "As early as possible, even if you are only just considering a video. More time often does more for the result than a bigger budget."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Invite us to your *tender*.",
+    "lead": "Email or call us. The first consultation is no-obligation, and you speak directly with the director."
+  }
+}

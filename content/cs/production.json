@@ -1,0 +1,25 @@
+{
+  "hero": {
+    "title": "AV *produkce*",
+    "lead": "Filmy, [reklamní spoty](page:commercials), dokumenty, věda a technologie, [firemní prezentace](page:corporate). Kompletní produkce od scénáře po finální master."
+  },
+  "showreel": {
+    "label": "Showreel",
+    "title": "Hrané filmy, reklamy,\ndokumenty, *věda*",
+    "intro": "Výběr z naší tvorby pro televize, značky a instituce. Pro řadu dalších ukázek a plné verze nás prosím [kontaktujte](page:contact).",
+    "playerTitle": "Showreel Fairfilm Praha",
+    "playerMeta": "Drama · Dokument · Reklama"
+  },
+  "emo": {
+    "label": "Celovečerní film",
+    "title": "Milá *Emo*",
+    "intro": "Celovečerní film v produkci Fairfilmu. Režisér Jiří Kairos Zeiner, absolvent FAMU a kameraman pro BBC, Discovery Channel a National Geographic. Film si v předpremiéře získává první okouzlené diváky.",
+    "playerTitle": "Milá Emo: Trailer",
+    "playerMeta": "Celovečerní film",
+    "ringText": "Trailer • Milá Emo • Trailer • Milá Emo • "
+  },
+  "clients": {
+    "label": "Naši klienti",
+    "title": "Seznamte se s naším\ntajemstvím *nejlepšího*\npoměru cena/kvalita"
+  }
+}

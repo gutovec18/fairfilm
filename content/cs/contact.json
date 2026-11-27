@@ -1,0 +1,79 @@
+{
+  "hero": {
+    "title": "Jak vám\nmůžeme *pomoci*?",
+    "lead": "Pro rozpočet a informace volejte nebo pište. Konzultace je nezávazná a mluvíte při ní rovnou s režisérem."
+  },
+  "form": {
+    "label": "Poptávkový formulář",
+    "interest": {
+      "legend": "Mám zájem o",
+      "options": {
+        "commercial": "Reklamní spot",
+        "corporate": "Firemní video",
+        "event": "Natáčení eventu",
+        "rental": "Pronájem ateliéru / štábu",
+        "personalWorkshop": "Workshop osobnostního rozvoje",
+        "teamWorkshop": "Workshop teambuildingu"
+      }
+    },
+    "fields": {
+      "name": "Vaše jméno",
+      "email": "E-mail",
+      "phone": "Telefon",
+      "company": "Firma",
+      "message": "Upřesnění"
+    },
+    "requiredNote": "Pole označená * jsou povinná.",
+    "errors": {
+      "name": "Vyplňte prosím jméno.",
+      "email": "Zadejte prosím platný e-mail."
+    },
+    "privacy": "S vašimi údaji bude nakládáno v souladu s GDPR. Ke zprávě připojíme i to, odkud jste na web přišli (např. z vyhledávače nebo z kampaně).",
+    "submit": "Odeslat poptávku",
+    "sending": "Odesíláme…",
+    "honeypot": "Toto pole nevyplňujte"
+  },
+  "sent": {
+    "title": "Děkujeme!",
+    "text": "Vaše poptávka k nám dorazila. Ozveme se vám co nejdříve.",
+    "again": "Nová zpráva"
+  },
+  "mailto": {
+    "title": "Ještě jeden krok",
+    "text": "Otevřeli jsme vaši e-mailovou aplikaci s připravenou zprávou. Poptávka k nám dorazí, až ji v ní odešlete. Pokud se aplikace neotevřela, napište nám přímo na {email}.",
+    "retry": "Otevřít zprávu znovu",
+    "again": "Zpět k formuláři"
+  },
+  "error": {
+    "text": "Zprávu se nepodařilo odeslat. Zkuste to prosím znovu, nebo nám ji pošlete e-mailem.",
+    "mailto": "Poslat e-mailem"
+  },
+  "message": {
+    "subject": "Poptávka: {interest}",
+    "name": "Jméno",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "company": "Firma",
+    "interest": "Mám zájem o",
+    "sourceHeading": "Zdroj návštěvy",
+    "campaign": "Kampaň (UTM)",
+    "adClick": "Kliknutí z reklamy",
+    "referrer": "Odkazující web",
+    "direct": "žádný (přímý vstup)",
+    "landing": "Vstupní stránka",
+    "formFrom": "Formulář otevřen ze stránky",
+    "formFromDirect": "přímo z formuláře",
+    "language": "Jazyk webu"
+  },
+  "side": {
+    "phone": "Telefon",
+    "email": "E-mail",
+    "director": "Režisér"
+  },
+  "map": {
+    "title": "Mapa",
+    "show": "Zobrazit mapu",
+    "note": "Mapa se načte ze služby Google Maps.",
+    "open": "Otevřít v Mapách Google"
+  }
+}

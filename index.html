@@ -2,21 +2,39 @@
 <html lang="cs">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="theme-color" content="#08080a" />
-    <meta name="description" content="Fairfilm: filmová a video produkce Praha. Reklamní spoty, firemní videa, filmový a televizní štáb, trikový ateliér a AI art." />
+    <!--app-head-->
+    <link rel="icon" type="image/png" href="/favicon.png" />
     <!-- Fonts the first screen needs; the rest load on demand -->
     <link rel="preload" href="/fonts/barlow-condensed-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/barlow-condensed-latin-ext-700-normal.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="preload" href="/media/video/hero-poster.webp" as="image" fetchpriority="high" />
-    <!-- Paint the brand background immediately, before any JS/CSS arrives -->
+    <!-- Brand background before any CSS arrives -->
     <style>html,body{background:#08080a;color:#f3efe8;margin:0}</style>
-    <title>Fairfilm | Videa, která pracují pro váš podnik</title>
+    <!-- Without JavaScript: show content that would otherwise wait for its entrance animation -->
+    <noscript>
+      <style>
+        [data-noscript='show']{opacity:1!important;transform:none!important}
+        [data-noscript='hide']{display:none!important}
+      </style>
+    </noscript>
   </head>
   <body>
-    <div id="root"></div>
+    <div id="root"><!--app-html--></div>
+    <!-- Background videos (data-autoplay) start right away, as the autoplay attribute would, but not with
+         reduced motion or Save-Data: then the poster stays. Same check as autoplayAllowed() in src/lib.ts. -->
+    <script>
+      (function () {
+        var c = navigator.connection
+        if ((window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || (c && c.saveData)) return
+        document.querySelectorAll('video[data-autoplay]').forEach(function (v) {
+          v.preload = 'auto'
+          var p = v.play()
+          if (p) p.catch(function () {})
+        })
+      })()
+    </script>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

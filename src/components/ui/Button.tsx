@@ -1,12 +1,17 @@
 import { ArrowUpRight } from 'lucide-react'
 import type { ReactNode } from 'react'
-import { Link } from 'react-router-dom'
+import type { PageId } from '../../i18n/pages'
 import { cx } from '../../lib'
+import { PageLink } from '../PageLink'
 import s from './Button.module.scss'
 
 type Props = {
   children: ReactNode
-  to?: string
+  /** Internal page (id from content/pages.json) */
+  page?: PageId
+  /** In-page anchor on `page`, without "#" */
+  hash?: string
+  /** External / mailto: / tel: / "#anchor" link */
   href?: string
   onClick?: () => void
   variant?: 'primary' | 'ghost' | 'dark'
@@ -15,7 +20,7 @@ type Props = {
   type?: 'button' | 'submit'
 }
 
-export function Button({ children, to, href, onClick, variant = 'primary', icon, className, type = 'button' }: Props) {
+export function Button({ children, page, hash, href, onClick, variant = 'primary', icon, className, type = 'button' }: Props) {
   const cls = cx(s.btn, s[variant], className)
   const inner = (
     <>
@@ -25,11 +30,11 @@ export function Button({ children, to, href, onClick, variant = 'primary', icon,
       <span className={s.icon}>{icon ?? <ArrowUpRight size={18} strokeWidth={2} />}</span>
     </>
   )
-  if (to) {
+  if (page) {
     return (
-      <Link to={to} className={cls}>
+      <PageLink to={page} hash={hash} className={cls}>
         {inner}
-      </Link>
+      </PageLink>
     )
   }
   if (href) {

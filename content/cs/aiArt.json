@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "title": "AI Art\n*Robofilosofie*",
+    "lead": "Kreativní produkce na hraně filmu, designu a umělé inteligence. Vizuály, koncepty a příběhy, které by kamera sama nenatočila."
+  },
+  "gallery": {
+    "label": "Galerie",
+    "title": "Stroje, které\n*přemýšlejí*",
+    "intro": "Série Robofilosofie zkoumá, co nás dělá lidmi, skrze tváře strojů. AI design využíváme v kampaních, storyboardech, key visualech i jako součást [hraných spotů](page:commercials).",
+    "openWork": "Otevřít dílo {n}",
+    "workAlt": "Robofilosofie, dílo {n}"
+  },
+  "lightbox": {
+    "label": "Náhled díla",
+    "close": "Zavřít",
+    "prev": "Předchozí dílo",
+    "next": "Další dílo"
+  },
+  "cta": {
+    "title": "Máte nápad, který *kamera* sama nenatočí?",
+    "lead": "Spojíme AI design s filmovým řemeslem, od konceptu po hotový spot."
+  }
+}

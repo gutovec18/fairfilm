@@ -1,0 +1,68 @@
+{
+  "hero": {
+    "title": "Reklamní spot\npřímo od *filmové*\nprodukce",
+    "imageAlt": "Kameraman Fairfilmu natáčí kurýra Wolt na břehu Vltavy, v pozadí Karlův most",
+    "lead": "Spoty pro televizi, online kampaně, sociální sítě i firemní komunikaci. Silný příběh. Jasný cíl. Reálný marketingový dopad."
+  },
+  "onSet": {
+    "caption": "Z natáčení reklamního spotu pro Wolt v Praze."
+  },
+  "intro": {
+    "statement": "Reklamní spot ve *filmové* kvalitě? Ve Fairfilmu spolupracujete přímo s režisérem a produkčním týmem.",
+    "body": "**Bez prostředníků, bez zbytečných nákladů a bez ztráty původní myšlenky.**\n\nDobrý nápad dnes prodává víc než drahá produkce. Klíčem je správné uchopení a vyprávění. Díky současným technologiím je vytvoření reklamního spotu podstatně jednodušší, což se projevuje i na výsledné ceně."
+  },
+  "audience": {
+    "label": "Pro koho",
+    "title": "Pro firmy, které…",
+    "items": [
+      "chtějí profesionální reklamu bez agenturních rozpočtů",
+      "potřebují rychlé a přímé rozhodování",
+      "hledají filmovou kvalitu i strategické uvažování",
+      "chtějí mít kontrolu nad výsledkem"
+    ]
+  },
+  "benefits": {
+    "label": "Co získáte",
+    "title": "S Fairfilmem získáte",
+    "items": [
+      "přímou komunikaci s tvůrci",
+      "kreativní koncept i produkci pod jednou střechou",
+      "efektivní využití rozpočtu",
+      "reklamní spot připravený pro TV i online prostředí"
+    ]
+  },
+  "process": {
+    "label": "Jak vzniká reklamní spot",
+    "title": "Od první myšlenky\npo *finální* využití",
+    "intro": "Každý projekt je jiný, ale proces zůstává jednoduchý a přehledný. Společně definujeme cíl reklamy, cílovou skupinu a způsob využití spotu.",
+    "steps": [
+      { "title": "Úvodní konzultace", "text": "Nezávazně si ujasníme cíl projektu, cílovou skupinu a způsob využití videa. Pomůžeme definovat, co má video skutečně splnit." },
+      { "title": "Koncept a návrh řešení", "text": "Navrhujeme kreativní směr, styl vyprávění a strukturu sdělení. Vzniká scénář a plán produkce odpovídající vašemu rozpočtu i strategii." },
+      { "title": "Produkce a natáčení", "text": "Zajišťujeme kompletní realizaci: štáb, techniku, lokace i vedení natáčení. Proces je organizovaný tak, aby minimálně zatěžoval váš tým." },
+      { "title": "Postprodukce", "text": "Střih, zvuk, barevné úpravy a finální ladění emocí i tempa. Průběžně konzultujeme, aby výsledek odpovídal očekávání." },
+      { "title": "Připraveno k využití", "text": "Dodáváme video optimalizované pro web, sociální sítě, kampaně i prezentace. Poradíme také, jak obsah využít co nejefektivněji." }
+    ]
+  },
+  "channels": {
+    "label": "Kde může váš spot fungovat",
+    "title": "Nejen\nv *televizi*",
+    "intro": "Dnes už reklamní spot nežije jen v televizi, funguje napříč celým marketingem.",
+    "items": {
+      "online": "Online kampaně a sociální sítě",
+      "youtube": "YouTube a LinkedIn marketing",
+      "tv": "Televize a HbbTV",
+      "cinema": "Kina a eventové prezentace",
+      "screens": "Obrazovky a digitální média"
+    }
+  },
+  "why": {
+    "label": "Proč přímo s Fairfilmem",
+    "title": "Agentury oddělují\nstrategii a produkci.\n*My* je spojujeme.",
+    "priceTitle": "Cena výroby reklamního spotu",
+    "priceText": "[Nechte si spočítat aktuální cenu](page:contact) podle našeho modelového scénáře. Seznamte se s naším tajemstvím nejlepšího poměru cena/kvalita."
+  },
+  "cta": {
+    "title": "Máte nápad na *reklamní* spot?",
+    "lead": "Rádi s vámi nezávazně probereme možnosti a navrhneme řešení."
+  }
+}

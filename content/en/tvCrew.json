@@ -1,0 +1,72 @@
+{
+  "hero": {
+    "title": "TV\n*crew*",
+    "lead": "Crews for TV programmes and corporate presentations. Our camera operators and sound recordists are FAMU graduates with experience in both film and television."
+  },
+  "cameras": {
+    "label": "Cameras",
+    "title": "4K crews\nfor *television*",
+    "items": {
+      "fs7": {
+        "tag": "Cinema style",
+        "title": "Sony FS7 / FX6",
+        "text": "A TV crew with a Sony FS7 or FX6 4K camera.",
+        "specs": [
+          { "k": "Format", "v": "4:4:4 · 2K, 4K, 6K, 8K" },
+          { "k": "Lenses", "v": "Zeiss prime set, zooms of your choice" }
+        ]
+      },
+      "z750": {
+        "tag": "Broadcast",
+        "title": "Sony PXW-Z750 XDCAM",
+        "text": "A TV crew with a PXW-Z750 XDCAM HD/4K camera.",
+        "specs": [
+          { "k": "Format", "v": "XDCAM HD / 4K" },
+          { "k": "Lenses", "v": "Zeiss prime set, zooms of your choice" }
+        ]
+      }
+    }
+  },
+  "crew": {
+    "index": "Crew",
+    "title": "Experience with broadcasters worldwide",
+    "text": "Our camera operators and sound recordists are FAMU graduates with experience in both film and television. They have shot for CNN, the BBC, National Geographic, Discovery Channel, CNBC, NHK, Starz, Česká televize, Nova, Prima and many others. Other roles are filled by proven professionals in their fields."
+  },
+  "sound": {
+    "index": "Sound",
+    "title": "Proven in the field",
+    "text": "Our Sennheiser, Neumann and Sound Devices audio equipment has been tested in the most demanding conditions. Every crew has a complete kit (read more about our [sound recordists](page:soundCrew)):",
+    "items": [
+      "Short shotgun microphone",
+      "2 wireless lavalier microphones",
+      "Wireless handheld microphone",
+      "Classic wired handheld mic, plus specialist microphones as needed"
+    ]
+  },
+  "extras": {
+    "label": "Just ask",
+    "title": "Anything\n*else*",
+    "priceTitle": "The total price depends on",
+    "priceItems": ["the amount of equipment and lighting", "the distance to the shoot", "the length and complexity of the shoot"],
+    "items": [
+      "Multi-camera shoots or a custom set-up on request",
+      "Additional camera crews",
+      "Specialist camera operators: aerial, underwater, Steadicam…",
+      "High-speed, time-lapse and other special-effects filming",
+      "Lighting from 100 W to 4 kW HMI",
+      "Vehicles for 4+1, 5+1 or 8+1 people",
+      "CVs of crew members",
+      "Attractive rates for editing and [post-production](page:videoProduction)",
+      "Loyalty discounts :-)",
+      "Filming for features and commercials: see our [film crew](page:filmCrew)"
+    ]
+  },
+  "clients": {
+    "label": "We have shot for",
+    "title": "Broadcasters\naround the *world*"
+  },
+  "cta": {
+    "title": "Need a *crew* for tomorrow?",
+    "lead": "Call or email us. We will confirm availability and the set-up within a few hours."
+  }
+}

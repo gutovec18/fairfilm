@@ -1,0 +1,89 @@
+{
+  "hero": {
+    "eyebrow": "Filmová a video produkce · Praha",
+    "title": "Videa, která\npracují pro\n*vás*.",
+    "showreel": "Showreel",
+    "consult": "Nezávazná konzultace"
+  },
+  "technique": {
+    "label": "Naše technika",
+    "title": "Točíme na\n*filmovou* techniku",
+    "imageAlt": "Filmová kamera ARRI Alexa s objektivem a sluneční clonou v protisvětle",
+    "items": {
+      "camera": {
+        "kicker": "Kamera",
+        "title": "RED 8K · ARRI · Sony",
+        "text": "Digitální kinematografie až v 8K. Stejná technika, na jakou se točí celovečerní filmy a reklamy pro světové značky."
+      },
+      "optics": {
+        "kicker": "Optika",
+        "title": "Sady Zeiss CP.3",
+        "text": "Každý objektiv má svůj charakter. Vybíráme ho podle příběhu, ne podle ceníku."
+      },
+      "onSet": {
+        "kicker": "Na place",
+        "title": "Vidíte výsledek hned",
+        "text": "Kalibrované monitory, zvuk Sennheiser a Sound Devices, světla až do 12 kW. Režisér je u monitoru s vámi."
+      }
+    },
+    "action": {
+      "kicker": "Akce",
+      "title": "Kamera jede.",
+      "text": "Od první konzultace po finální master. Vše pod jednou střechou.",
+      "imageAlt": "Filmový štáb při natáčení v ateliéru, siluety v protisvětle",
+      "link": "Filmový štáb a technika"
+    }
+  },
+  "showreel": {
+    "label": "Showreel",
+    "title": "Filmy, reklamy\na *dokumenty*",
+    "intro": "Natáčíme pro BBC, Discovery Channel, National Geographic, Mercedes-Benz, Pepsi, UNICEF, Wolt a mnoho dalších. Stejnou kvalitu přinášíme i značkám a firmám.",
+    "playerTitle": "Showreel Fairfilm Prague",
+    "link": "Další ukázky naší práce"
+  },
+  "process": {
+    "label": "Jak spolupráce probíhá",
+    "title": "Od nápadu\npo *výsledek*",
+    "link": "Postup krok za krokem",
+    "steps": {
+      "consult": {
+        "title": "Úvodní konzultace",
+        "text": "Nezávazně si ujasníme cíl projektu, cílovou skupinu a způsob využití videa. Pomůžeme definovat, co má video skutečně splnit."
+      },
+      "concept": {
+        "title": "Koncept a scénář",
+        "text": "Navrhujeme kreativní směr, styl vyprávění a strukturu sdělení. Vzniká scénář a plán produkce odpovídající rozpočtu i strategii."
+      },
+      "production": {
+        "title": "Natáčení a postprodukce",
+        "text": "Štáb, technika, lokace i vedení natáčení. Pak střih, zvuk, barevné úpravy a finální ladění emocí i tempa."
+      },
+      "impact": {
+        "title": "Připraveno k využití",
+        "text": "Dodáváme video optimalizované pro web, sociální sítě, kampaně i prezentace. Poradíme také, jak ho využít co nejefektivněji."
+      }
+    }
+  },
+  "services": {
+    "label": "Co děláme",
+    "title": "Od spotu\npo *celovečerák*",
+    "items": {
+      "spot": { "title": "Reklamní spoty", "note": "TV · online · sociální sítě" },
+      "corporate": { "title": "Firemní prezentace", "note": "B2B · veletrhy · employer branding" },
+      "film": { "title": "Film a dokument", "note": "Hrané filmy · TV pořady" },
+      "science": { "title": "Věda a technologie", "note": "Laboratoře · průmysl · výroba" },
+      "interview": { "title": "Rozhovory a storytelling", "note": "Výpovědi · portréty · kampaně" },
+      "aiArt": { "title": "AI Art", "note": "Robofilosofie · AI design" }
+    }
+  },
+  "clients": {
+    "label": "Reference",
+    "title": "Firmy, které nám\n*důvěřují*",
+    "link": "Ukázky a reference"
+  },
+  "divisions": {
+    "label": "Produkce",
+    "title": "Vše pod jednou\n*střechou*",
+    "link": "Celá produkce"
+  }
+}

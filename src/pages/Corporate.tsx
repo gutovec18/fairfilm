@@ -1,3 +1,10 @@
+// Reference implementation of a converted page: all copy in content/{cs,en}/corporate.json,
+// images and structure here. Structure follows AIDA: attention (questions) → interest (what the video
+// does for you) → desire (proof: work, references, transparent process, price) → action (CTA).
+import cs from '../../content/cs/corporate.json'
+import en from '../../content/en/corporate.json'
+import { RichText } from '../components/Rich'
+import { Button } from '../components/ui/Button'
 import { CTA } from '../components/ui/CTA'
 import { LogoCarousel } from '../components/ui/LogoCarousel'
 import { PageHero } from '../components/ui/PageHero'
@@ -5,135 +12,152 @@ import { Reveal } from '../components/ui/Reveal'
 import { SectionHead } from '../components/ui/SectionHead'
 import { VideoPlayer } from '../components/ui/VideoPlayer'
 import { site } from '../data/site'
+import { defineCopy, useCopy } from '../i18n/copy'
 import { cx, media } from '../lib'
-import { Timeline } from './blocks'
+import { Card, Timeline } from './blocks'
+import c from './Corporate.module.scss'
 import s from './Page.module.scss'
 
-const categories = [
-  { img: 'img/svc-science.webp', label: 'Věda' },
-  { img: 'img/svc-veda.webp', label: 'Technologie' },
-  { img: 'img/svc-automotive.webp', label: 'Automotive' },
-  { img: 'img/svc-prumysl.webp', label: 'Průmysl' },
-  { img: 'img/svc-prezentacni.webp', label: 'Prezentační video' },
-  { img: 'img/svc-korporatni.webp', label: 'Korporátní video' },
-  { img: 'img/svc-produktove.webp', label: 'Produktové video' },
-  { img: 'img/svc-firemniprezentace.webp', label: 'Firemní videoprezentace' },
-  { img: 'img/svc-rozhovory.webp', label: 'Rozhovory' },
-  { img: 'img/svc-konference.webp', label: 'Konference a eventy' },
-  { img: 'img/svc-neziskovky.webp', label: 'Neziskové organizace' },
-  { img: 'img/svc-socialni-site.webp', label: 'Sociální sítě' },
-  { img: 'img/svc-promo.webp', label: 'Promo video' },
-]
+const copy = defineCopy(cs, en)
 
-const steps = [
-  {
-    title: 'Nezávazná poptávka',
-    text: 'I když teprve zvažujete výrobu videoprezentace, dejte nám vědět co nejdříve. Dostatek času pomůže kvalitě výsledku často víc než větší rozpočet.',
-  },
-  {
-    title: 'Scénář videoprezentace',
-    text: 'Po nastudování problematiky dohodneme bodový scénář, upřesníme rozpočet a harmonogram natáčení. Grafika vzniká souběžně s natáčením. Kvalitní scénář obvykle trvá 1–2 týdny.',
-  },
-  {
-    title: 'Natáčení ve firmě',
-    text: 'Většinou záležitost jednoho až dvou dnů. Doporučujeme připravit nové oblečení pro zaměstnance a dohlédnout na vybraný provoz a kanceláře.',
-  },
-  {
-    title: 'Sestřih',
-    text: 'První hrubý off-line sestřih obvykle následuje do týdne po natáčení. Pak lze naplánovat první prezentaci nebo poslat video ke korekci.',
-  },
-  {
-    title: 'Grafické a trikové práce',
-    text: 'Po schválení off-line střihu dotvoříme grafické prvky v konečné kvalitě (3–10 dní). V ceně nabízíme dvě kola úprav, na každou počítejte se třemi dny.',
-  },
-  {
-    title: 'Schválení finální verze',
-    text: 'Finální mix zvuku a výroba videa v různých formátech: pro YouTube, sociální sítě, veletrhy, prezentace i obchodní jednání.',
-  },
-  {
-    title: 'Jazykové verze',
-    text: 'Včasná příprava textů pro obraz i voice-over výrazně zkrátí výrobu mutací. Překlad a dabing trvá přibližně týden.',
-  },
-  {
-    title: 'Cena',
-    text: 'Cena se počítá na základě scénáře podle počtu natáčecích dnů, náročnosti natáčení a požadavků na vzhled. Napište si o rozpočet.',
-  },
-]
+/** Category cards: image per key; labels come from `categories.items` in the content file. */
+const categories = [
+  { key: 'science', img: 'svc-science' },
+  { key: 'technology', img: 'svc-veda' },
+  { key: 'automotive', img: 'svc-automotive' },
+  { key: 'industry', img: 'svc-prumysl' },
+  { key: 'presentation', img: 'svc-prezentacni' },
+  { key: 'corporate', img: 'svc-korporatni' },
+  { key: 'product', img: 'svc-produktove' },
+  { key: 'company', img: 'svc-firemniprezentace' },
+  { key: 'interviews', img: 'svc-rozhovory' },
+  { key: 'events', img: 'svc-konference' },
+  { key: 'nonprofit', img: 'svc-neziskovky' },
+  { key: 'social', img: 'svc-socialni-site' },
+  { key: 'promo', img: 'svc-promo' },
+] as const satisfies readonly { key: keyof typeof cs.categories.items; img: string }[]
+
+const benefits = ['explain', 'everywhere', 'quality', 'languages'] as const
 
 export function Corporate() {
+  const t = useCopy(copy)
+
   return (
     <>
       <PageHero
-        crumbs={[{ label: 'Firemní prezentace' }]}
-        title={'Firemní\n*videoprezentace*'}
-        lead="Veletrhy, internet, B2B i B2C. Nechte náš tým vyprávět váš jedinečný firemní příběh."
+        title={t.hero.title}
+        lead={t.hero.lead}
         video={media('video/clip-corporate.mp4')}
         image={media('img/svc-firemniprezentace.webp')}
       />
 
-      <section className={s.section} id="obsah">
+      {/* Attention: the visitor's own questions */}
+      <section className={s.section} id="obsah" aria-labelledby="otazky">
+        <div className="container">
+          <SectionHead id="otazky" label={t.questions.label} title={t.questions.title} align="stack" />
+          <ol className={c.questions}>
+            {t.questions.items.map((q, i) => (
+              <Reveal as="li" key={i} delay={i * 0.08}>
+                <span className={c.qNum} aria-hidden>
+                  {String(i + 1).padStart(2, '0')}
+                </span>
+                <p>{q}</p>
+              </Reveal>
+            ))}
+          </ol>
+          <Reveal className={c.answer}>
+            <p>{t.questions.answer}</p>
+          </Reveal>
+        </div>
+      </section>
+
+      {/* Interest: what a presentation video does for them */}
+      <section className={cx(s.section, s.tight)} aria-label={t.value.label}>
         <div className="container">
           <div className={s.intro}>
-            <Reveal className={s.statement}>
-              Prezentační video je jeden z <em>nejefektivnějších</em> nástrojů marketingové komunikace.
+            <Reveal>
+              <p className={c.eyebrow}>{t.value.label}</p>
+              <h2 className={s.statement}>
+                <RichText text={t.value.statement} />
+              </h2>
             </Reveal>
             <Reveal className={s.body} delay={0.1}>
-              <p>
-                Náš tým kreativců, filmařů a specialistů vám nabízí řešení na evropské úrovni. Využijte našich zkušeností s
-                výrobou prezentací prestižních českých, ale hlavně nadnárodních společností.
-              </p>
-              <p>
-                <strong>Nechte náš tým vyprávět váš jedinečný firemní příběh.</strong>
-              </p>
+              <RichText text={t.value.body} block />
             </Reveal>
           </div>
+
+          <div className={cx(s.grid2, c.benefits)}>
+            {benefits.map((key, i) => (
+              <Card key={key} index={String(i + 1).padStart(2, '0')} title={t.value.benefits[key].title} delay={(i % 2) * 0.08}>
+                <p>{t.value.benefits[key].text}</p>
+              </Card>
+            ))}
+          </div>
+
+          <Reveal className={s.center}>
+            <Button page="contact">{t.value.cta}</Button>
+          </Reveal>
         </div>
       </section>
 
       <section className={cx(s.section, s.tight)}>
         <div className="container">
-          <SectionHead label="Obory a formáty" title={'Natáčíme\n*všude*'} />
-          <div className={s.grid4}>
-            {categories.map((c, i) => (
-              <Reveal key={c.label} delay={(i % 4) * 0.06}>
+          <SectionHead label={t.categories.label} title={t.categories.title} intro={<p>{t.categories.intro}</p>} />
+          <ul className={s.grid4}>
+            {categories.map((cat, i) => (
+              <Reveal as="li" key={cat.key} delay={(i % 4) * 0.06}>
                 <div className={s.imgCard}>
-                  <img src={media(c.img.replace('img/', 'img/card/'))} alt="" loading="lazy" decoding="async" />
-                  <span>{c.label}</span>
+                  <img src={media(`img/card/${cat.img}.webp`)} alt="" loading="lazy" decoding="async" />
+                  <span>{t.categories.items[cat.key]}</span>
                 </div>
               </Reveal>
             ))}
-          </div>
+          </ul>
         </div>
       </section>
 
+      {/* Desire: proof (work, references), a transparent process and a clear price model */}
       <section className={cx(s.section, s.alt)}>
         <div className="container">
-          <SectionHead
-            label="Jak vzniká videoprezentace"
-            title={'Osm kroků\nk *hotovému* videu'}
-            intro={<p>Transparentní proces s jasnými termíny. Víte, co se děje v každé fázi a kolik to bude stát.</p>}
-          />
-          <Timeline steps={steps} />
-        </div>
-      </section>
-
-      <section className={s.section}>
-        <div className="container">
-          <SectionHead label="Showreel" title={'Ukázky z\n*naší* tvorby'} />
+          <SectionHead label={t.showreel.label} title={t.showreel.title} intro={<p>{t.showreel.intro}</p>} />
           <Reveal>
-            <VideoPlayer src={site.reelUrl} poster={media('video/reel-poster.webp')} title="Showreel Fairfilm" meta="Věda · Technologie · Průmysl" />
+            <VideoPlayer src={site.reelUrl} poster={media('video/reel-poster.webp')} title={t.showreel.playerTitle} meta={t.showreel.playerMeta} />
           </Reveal>
         </div>
       </section>
 
       <section className={cx(s.section, s.light)}>
         <div className="container">
-          <SectionHead label="Reference" tone="light" title={'Následující firmy nám\ndaly *důvěru*'} intro={<p>Zvolte si nás také.</p>} />
+          <SectionHead label={t.references.label} tone="light" title={t.references.title} intro={<p>{t.references.intro}</p>} />
         </div>
         <LogoCarousel />
       </section>
 
-      <CTA title="Pozvěte nás do svého *výběrového* řízení." />
+      <section className={s.section} id="postup">
+        <div className="container">
+          <SectionHead label={t.process.label} title={t.process.title} intro={<p>{t.process.intro}</p>} />
+          <Timeline steps={t.process.steps.map((st) => ({ title: st.title, text: <RichText text={st.text} /> }))} />
+        </div>
+      </section>
+
+      <section className={cx(s.section, s.alt)} id="otazky-a-odpovedi">
+        <div className="container">
+          <SectionHead label={t.faq.label} title={t.faq.title} />
+          <div className={c.faq}>
+            {t.faq.items.map((item, i) => (
+              <Reveal key={i} className={c.faqItem} delay={(i % 2) * 0.08}>
+                <h3>{item.q}</h3>
+                <p>
+                  <RichText text={item.a} />
+                </p>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Action */}
+      <CTA title={t.cta.title} lead={t.cta.lead} />
     </>
   )
 }

@@ -1,0 +1,145 @@
+{
+  "hero": {
+    "title": "Firemní\n*videoprezentace*",
+    "lead": "Víte, co vaše firma umí. Pomůžeme vám to ukázat tak, aby to pochopil i každý, kdo vás ještě nezná."
+  },
+  "questions": {
+    "label": "Poznáváte se?",
+    "title": "Tři otázky\nna *začátek*",
+    "items": [
+      "Máte skvělý produkt nebo službu, o kterých by mělo vědět více zákazníků?",
+      "Chcete namluvit informační video k nově spuštěné službě nebo produktové řadě?",
+      "Chcete se prosadit proti konkurenci, která nabízí horší produkty než vy, ale má lepší prezentaci?"
+    ],
+    "answer": "Pokud jste alespoň jednou přikývli, jste na správném místě. Kvalita vašich produktů si zaslouží stejně kvalitní prezentaci. A právě tu pro vás natočíme."
+  },
+  "value": {
+    "label": "Co pro vás video udělá",
+    "statement": "Prezentační video je jeden z *nejefektivnějších* nástrojů marketingové komunikace.",
+    "body": "Zákazník se rozhoduje rychle. Během pár minut potřebuje pochopit, co nabízíte, v čem je to dobré a proč by to měl koupit právě od vás. Video mu to řekne srozumitelně a přesvědčivě, ať se dívá na vašem webu, na veletrhu, nebo při obchodním jednání.\n\n**Nechte náš tým vyprávět váš jedinečný firemní příběh.**",
+    "benefits": {
+      "explain": {
+        "title": "Vysvětlí to za vás",
+        "text": "Nová služba, složitý produkt nebo celá produktová řada: video je představí jasně a v pořadí, které dává smysl. Kdykoli a komukoli."
+      },
+      "everywhere": {
+        "title": "Jedno natáčení, mnoho použití",
+        "text": "Hotové video dodáme v různých formátech: pro web, YouTube, sociální sítě, veletrhy, prezentace i obchodní jednání."
+      },
+      "quality": {
+        "title": "Ukáže vás v nejlepším světle",
+        "text": "Točíme na stejnou techniku jako celovečerní filmy a reklamy světových značek. Váš produkt si zaslouží stejnou péči."
+      },
+      "languages": {
+        "title": "Mluví jazykem vašich zákazníků",
+        "text": "Připravíme jazykové verze s titulky nebo s dabingem, aby video fungovalo i na zahraničních trzích."
+      }
+    },
+    "cta": "Probrat můj projekt"
+  },
+  "categories": {
+    "label": "Obory a formáty",
+    "title": "Ať děláte\n*cokoli*",
+    "intro": "Natáčíme ve výrobě, v laboratořích, v kancelářích i na konferencích. Na oboru tolik nezáleží. Důležité je, co má video vašim zákazníkům sdělit.",
+    "items": {
+      "science": "Věda",
+      "technology": "Technologie",
+      "automotive": "Automotive",
+      "industry": "Průmysl",
+      "presentation": "Prezentační video",
+      "corporate": "Korporátní video",
+      "product": "Produktové video",
+      "company": "Firemní videoprezentace",
+      "interviews": "Rozhovory",
+      "events": "Konference a eventy",
+      "nonprofit": "Neziskové organizace",
+      "social": "Sociální sítě",
+      "promo": "Promo video"
+    }
+  },
+  "showreel": {
+    "label": "Ukázky",
+    "title": "Podívejte se,\njak *pracujeme*",
+    "intro": "Natáčíme pro BBC, Discovery Channel a National Geographic a stejnou péči věnujeme i firemním videím. Využijte našich zkušeností s výrobou prezentací prestižních českých, ale hlavně nadnárodních společností.",
+    "playerTitle": "Showreel Fairfilm",
+    "playerMeta": "Věda · Technologie · Průmysl"
+  },
+  "references": {
+    "label": "Reference",
+    "title": "Tyto firmy nám\nuž daly *důvěru*",
+    "intro": "Zvolte si nás také."
+  },
+  "process": {
+    "label": "Jak vzniká videoprezentace",
+    "title": "Osm kroků\nk *hotovému* videu",
+    "intro": "Žádná překvapení. V každé fázi víte, co se děje, kolik času to zabere a co od vás budeme potřebovat.",
+    "steps": [
+      {
+        "title": "Nezávazná poptávka",
+        "text": "I když teprve zvažujete výrobu videoprezentace, dejte nám vědět co nejdříve. Dostatek času pomůže kvalitě výsledku často víc než větší rozpočet."
+      },
+      {
+        "title": "Scénář videoprezentace",
+        "text": "Nastudujeme vaši problematiku a dohodneme bodový scénář, upřesníme rozpočet a harmonogram natáčení. Grafika vzniká souběžně s natáčením. Kvalitní scénář obvykle trvá 1–2 týdny."
+      },
+      {
+        "title": "Natáčení ve firmě",
+        "text": "Většinou je to záležitost jednoho až dvou dnů. Doporučujeme připravit zaměstnancům nové oblečení a dohlédnout na vybraný provoz a kanceláře."
+      },
+      {
+        "title": "Sestřih",
+        "text": "První hrubý off-line sestřih obvykle následuje do týdne po natáčení. Pak můžete naplánovat první prezentaci nebo nám video vrátit s připomínkami."
+      },
+      {
+        "title": "Grafické a trikové práce",
+        "text": "Po schválení off-line střihu dotvoříme grafické prvky v konečné kvalitě (3–10 dní). V ceně jsou dvě kola úprav, na každé počítejte se třemi dny."
+      },
+      {
+        "title": "Schválení finální verze",
+        "text": "Finální mix zvuku a výroba videa v různých formátech: pro YouTube, sociální sítě, veletrhy, prezentace i obchodní jednání."
+      },
+      {
+        "title": "Jazykové verze",
+        "text": "Včasná příprava textů pro obraz i voice-over výrazně zkrátí výrobu mutací. Překlad a dabing trvají přibližně týden."
+      },
+      {
+        "title": "Cena",
+        "text": "Cenu počítáme ze scénáře podle počtu natáčecích dnů, náročnosti natáčení a požadavků na vzhled. [Napište si o rozpočet](page:contact)."
+      }
+    ]
+  },
+  "faq": {
+    "label": "Na co se nás ptáte",
+    "title": "Otázky, které\nsi *nejspíš* kladete",
+    "items": [
+      {
+        "q": "Kolik to bude stát?",
+        "a": "Cenu počítáme ze scénáře: podle počtu natáčecích dnů, náročnosti natáčení a požadavků na vzhled videa. Rozpočet upřesníme spolu se scénářem, tedy dřív, než se začne natáčet. V ceně jsou dvě kola úprav."
+      },
+      {
+        "q": "Kolik času nám natáčení vezme?",
+        "a": "Samotné natáčení ve firmě obvykle zabere jeden až dva dny. Scénář vzniká zpravidla 1–2 týdny a první hrubý sestřih máte většinou do týdne po natáčení."
+      },
+      {
+        "q": "Co když nevíme, co do videa dát?",
+        "a": "S tím počítáme. Nejdřív se seznámíme s vaší firmou a jejími produkty a pak společně dohodneme bodový scénář. Pomůžeme vám ujasnit si, co má video skutečně splnit."
+      },
+      {
+        "q": "S kým budeme jednat?",
+        "a": "Přímo s režisérem. Bez prostředníků, bez zbytečných nákladů a bez ztráty původní myšlenky."
+      },
+      {
+        "q": "Zvládnete i cizojazyčné verze?",
+        "a": "Ano. Když texty pro obraz a voice-over připravíme včas, výroba mutací se výrazně zkrátí. Překlad a dabing trvají přibližně týden."
+      },
+      {
+        "q": "Kdy se máme ozvat?",
+        "a": "Co nejdříve, i když výrobu videa teprve zvažujete. Dostatek času pomůže kvalitě výsledku často víc než větší rozpočet."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Pozvěte nás do svého *výběrového* řízení.",
+    "lead": "Napište nebo zavolejte. První konzultace je nezávazná a mluvíte při ní rovnou s režisérem."
+  }
+}

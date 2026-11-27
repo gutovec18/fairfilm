@@ -20,6 +20,7 @@ export function Reveal({ children, className, delay = 0, y = 40, as = 'div' }: P
       whileInView={{ opacity: 1, y: 0 }}
       viewport={{ once: true, margin: '0px 0px -12% 0px' }}
       transition={{ duration: 1.1, ease: EASE_OUT, delay }}
+      data-noscript="show"
     >
       {children}
     </Tag>

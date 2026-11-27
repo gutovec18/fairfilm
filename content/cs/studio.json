@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Ateliér a\n*trikové* studio",
+    "lead": "Greenscreen, bluescreen, podcastové a TV studio v centru Prahy. Kompletně vybavené pro televizní pořady, filmy, reklamy, klipy i prezentace."
+  },
+  "facts": [
+    { "value": "3 m", "label": "výška pozadí" },
+    { "value": "4–6 m", "label": "šířka pozadí" },
+    { "value": "10 m", "label": "odstup od pozadí a zázemí" },
+    { "value": "5 kW", "label": "Fresnel · LED 5600 K / Tungsten 3200 K · flicker free" }
+  ],
+  "intro": {
+    "statement": "Trikový ateliér · greenscreen · bluescreen · *podcastové studio*",
+    "body": "Ateliér bude připravený a zasvícený kameramanem **den předem**. Během vaší frekvence se můžete věnovat hercům a vlastnímu natáčení.\n\nSpecializovaný kameraman ateliér dobře zná, sám jej navrhoval. Připraví vše podle vašich požadavků a může sám pracovat i se světly, takže odpadá potřeba platit osvětlovače."
+  },
+  "gear": {
+    "label": "Nabídka technologie",
+    "title": "Tři sestavy podle\n*největší poptávky*",
+    "intro": "Ke všem cenám se připočítá DPH 21 %. [Zvukaře](page:soundCrew) s vybavením dodáme podle aktuální nabídky.",
+    "items": {
+      "red": {
+        "tag": "01 · Film a reklama",
+        "title": "RED Epic 6K",
+        "text": "Zasvícený ateliér s greenscreenem a zázemím pro film a reklamu do 6K při vzorkování 4:4:4.",
+        "specs": [
+          { "k": "Rozlišení", "v": "6144 × 3160, 4:4:4, REDRAW" },
+          { "k": "Optika", "v": "Zoom ZEISS LWZ3 21–100, sada Zeiss CP.3" },
+          { "k": "Grip", "v": "Stativ Sachtler, kamerová jízda" },
+          { "k": "Monitor", "v": "Kalibrovaný 22″" },
+          { "k": "Štáb", "v": "Lighting cameraman / DOP" }
+        ],
+        "price": { "value": "19 000 Kč", "note": "denní frekvence" }
+      },
+      "alexa": {
+        "tag": "02 · Film a reklama",
+        "title": "ARRI Alexa",
+        "text": "Zasvícený ateliér s greenscreenem a zázemím pro film a reklamu s kamerou ARRI Alexa podle vašich požadavků.",
+        "specs": [
+          { "k": "Formát", "v": "ProRes HQ, ARRIRAW" },
+          { "k": "Optika", "v": "Sada pevných objektivů na vyžádání" },
+          { "k": "Štáb", "v": "Lighting cameraman / DOP" }
+        ],
+        "price": { "value": "Na dotaz", "note": "aktuální cena" }
+      },
+      "fs7": {
+        "tag": "03 · TV · stream · prezentace",
+        "title": "Sony PXW-FS7 4K",
+        "text": "Trikové natáčení ve filmové kvalitě, TV tvorba, firemní prezentace, online streaming a livestream.",
+        "specs": [
+          { "k": "Rozlišení", "v": "4096 × 2160, 4:2:2, 1–60 fps (HD 120 fps)" },
+          { "k": "Formát", "v": "DNG, LVG, ProRes HQ, MPEG" },
+          { "k": "Optika", "v": "Zoom ZEISS LWZ3 21–100, Zeiss CP.3" },
+          { "k": "Grip", "v": "Stativ Sachtler, kamerová jízda" }
+        ],
+        "price": { "value": "Na dotaz", "note": "aktuální cena" }
+      }
+    },
+    "sound": "[Zvukař](page:soundCrew) s vybavením: 4CH mixer, MKH 416, mikroportová sada Sennheiser SK/EK 2000, sada klasických i skrytých mikrofonů."
+  },
+  "benefits": {
+    "label": "Výhody",
+    "title": "Proč točit\n*u nás*",
+    "keying": {
+      "index": "Klíčování",
+      "title": "Čisté pozadí",
+      "items": [
+        "Odstup od pozadí 10 m, výška 3 m, šířka 4–6 m",
+        "Vynikající klíčovací pozadí s minimálním zpětným odrazem",
+        "Live greenkey pro 4K i HD formát",
+        "Virtuální studio, bluescreen, greenscreen, luma key",
+        "Různobarevná pozadí"
+      ]
+    },
+    "tech": {
+      "index": "Technika",
+      "title": "Post a světla",
+      "items": [
+        "Bohatý světelný park: Fresnel 5 kW, 2 kW, 1 kW, ARRI 300 W, Dedolight 100 W",
+        "VFX Fusion, Motion, FCPX na Mac Studio a iMac 5K",
+        "Kalibrovaný 24″ monitor Eizo",
+        "Referenční TV monitor Ikegami",
+        "Dva druhy čtecího zařízení"
+      ]
+    },
+    "facilities": {
+      "index": "Zázemí",
+      "title": "Multifunkční prostory",
+      "items": ["Internet", "Maskérna a šatna", "Sprcha", "Kuchyňka, občerstvení", "Příjemné posezení"]
+    }
+  },
+  "analog": {
+    "imageAlt": "Postava před zářivým vzorovaným pozadím, záběr z natáčení",
+    "label": "Fotokomora a fotoateliér",
+    "title": "Analog\nnení *mrtvý*",
+    "body": "Kinofilm, 6×6, 6×7, 6×9. Vyvolávání černobílých filmů a zvětšování fotografií v kompletně vybavené fotokomoře o velikosti 5 × 2,2 m. Cena podle dohody a spotřebovaného materiálu.\n\nLekce se zkušeným lektorem, absolventem či pedagogem FAMU. Po dohodě a zaškolení i samostatná práce. K dispozici je i fotoateliér s trvalými světly, záblesky a rekvizitami. Kurzy najdete ve [Fairfilm akademii](page:academy)."
+  },
+  "cta": {
+    "title": "Rezervujte si *ateliér* na svůj natáčecí den.",
+    "lead": "Ozvěte se s termínem a požadavky. Vše připravíme a zasvítíme předem."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "hero": {
+    "title": "Sound recordists\nfor film, TV\nand *commercials*",
+    "lead": "Freelance film and television sound recordist. Experienced professionals who have worked mainly for American, British and German broadcasters and production companies."
+  },
+  "intro": {
+    "imageAlt": "A shotgun microphone in a windshield",
+    "label": "Sound you can't ignore",
+    "title": "Good pictures\nneed *great*\nsound",
+    "text": "Sound Devices, Sennheiser, Sanken. Kit proven with broadcasters around the world, from office interviews to underwater shoots. We are happy to pair our sound recordist with a [TV crew](page:tvCrew) or a [film crew](page:filmCrew)."
+  },
+  "setups": {
+    "label": "Packages",
+    "title": "Choose your\n*package*",
+    "intro": "Prices exclude 21% VAT.",
+    "tv": {
+      "index": "Package 01",
+      "title": "Sound recordist with kit for TV and corporate work",
+      "price": { "value": "CZK 8,600", "note": "per shooting day" },
+      "items": [
+        "8-track Sound Devices MixPre II recorder and mixer",
+        "Short shotgun mics: MKH 8060, MKH 8050, MKH 416 U3",
+        "3 Sennheiser SK/EK 2000 wireless lavalier sets or equivalent",
+        "Sanken COS 11 and Sennheiser microphones",
+        "Two-channel monitoring for the director",
+        "Stereo mic kit",
+        "Stereo kit for underwater recording (hydrophone)",
+        "Stereo geophone · 5.1 biophone"
+      ],
+      "note": "5 more wireless lavalier sets available at CZK 600 per set. A discount is possible if you need less kit."
+    },
+    "film": {
+      "index": "Package 02",
+      "title": "Sound recordist for feature films and TV commercials",
+      "badge": "Film",
+      "price": { "value": "Depends on kit", "note": "on request" },
+      "text": "A complete sound solution for feature films and commercials. Available:",
+      "items": ["Boom operators", "Additional kit to your requirements", "We support non-profit projects and start-ups"]
+    },
+    "note": "A shooting day is up to 10 hours, including travel to set. Overtime is CZK 800 per hour."
+  },
+  "cta": {
+    "title": "Book a *sound recordist* for your project.",
+    "lead": "Tell us the dates, location and type of project. We will fine-tune the kit and package together."
+  }
+}

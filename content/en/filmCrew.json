@@ -1,0 +1,101 @@
+{
+  "hero": {
+    "title": "Film\n*crew*",
+    "lead": "Feature films, TV drama and commercials. A crew with a digital cinema camera, from RED 8K to the classic ARRICAM 35 mm."
+  },
+  "cameras": {
+    "label": "Cameras",
+    "title": "Digital\n*cinematography*",
+    "intro": "Zeiss prime set and zooms of your choice. We are happy to source a different camera on request.",
+    "items": {
+      "red": {
+        "tag": "Main camera",
+        "title": "RED Epic 8K Helium",
+        "text": "A film crew with the RED EPIC 8K HELIUM DSMC2 S35, a digital cinema camera.",
+        "specs": [
+          { "k": "Resolution", "v": "2K, 4K, 6K, 8K · 4:4:4" },
+          { "k": "Sensor", "v": "Super 35" },
+          { "k": "Lenses", "v": "Zeiss prime set, zooms of your choice" }
+        ]
+      },
+      "alexa": {
+        "tag": "Commercials & film",
+        "title": "ARRI Alexa · Amira · Mini",
+        "text": "A Super 35 mm 3.4K digital cinema camera for features and commercials.",
+        "specs": [
+          { "k": "Sensor", "v": "Super 35 mm, 3.4K" },
+          { "k": "Lenses", "v": "Prime set and zoom of your choice" }
+        ]
+      },
+      "f55": {
+        "tag": "Film",
+        "title": "Sony PMW-F55",
+        "text": "A Super 35 mm 4K digital cinema camera.",
+        "specs": [
+          { "k": "Sensor", "v": "Super 35 mm, 4K" },
+          { "k": "Lenses", "v": "Prime set and zoom of your choice" }
+        ]
+      },
+      "fs7": {
+        "tag": "TV and documentary",
+        "title": "Sony PXW-FS7",
+        "text": "A Super 35 mm sensor for a cinematic look.",
+        "specs": [
+          { "k": "Zoom", "v": "Zeiss LWZ 21–100 mm / T 2.9–3.9" },
+          { "k": "Primes", "v": "11 mm / 2.0 · 14 mm / 2.8 · 85 mm / T 1.5" },
+          { "k": "Zooms", "v": "18–36 mm / T 1.9 · 70–200 mm / T 2.9" }
+        ]
+      }
+    }
+  },
+  "arricam": {
+    "index": "Classic",
+    "title": "ARRICAM 35 mm",
+    "badge": "Shoots film",
+    "text": "A classic film camera that we still offer. Prime set and zoom of your choice.",
+    "alt": "ARRICAM 35 mm film camera"
+  },
+  "setups": {
+    "label": "Crew packages",
+    "title": "Tailor-made\n*crews*",
+    "intro": "A shooting day is up to 10 hours. We are VAT-registered.",
+    "items": [
+      {
+        "index": "Package 01",
+        "title": "DOP + camera assistant + focus puller",
+        "text": "A compact camera team for commercials, music videos and smaller drama projects."
+      },
+      {
+        "index": "Package 02",
+        "title": "+ Sound recordist",
+        "text": "The camera team plus an experienced [sound recordist](page:soundCrew) with a complete kit."
+      },
+      {
+        "index": "Package 03",
+        "title": "+ Sound recordist + lighting technicians",
+        "badge": "Complete",
+        "text": "A full film crew including lighting technicians and a lighting package."
+      }
+    ]
+  },
+  "extras": {
+    "label": "Just ask",
+    "title": "Anything\nelse. *Done.*",
+    "items": [
+      "Any other camera of your choice",
+      "Multi-camera shoots",
+      "Lighting from 100 W Dedolights to 12 kW HMIs, Kino Flos, LED panels…",
+      "CVs of crew members",
+      "Special cameras and equipment: high speed up to 1,000 fps, underwater housings, 4K GoPro, drone…",
+      "Dolly, camera crane, Steadicam, gimbal…",
+      "Any combination of kit and technical requirements",
+      "[Post-production](page:videoProduction) is handled by Fairfilm",
+      "Discounts for non-commercial and interesting projects",
+      "Crews for TV programmes: see our [TV crew](page:tvCrew)"
+    ]
+  },
+  "cta": {
+    "title": "Film crew enquiries and *bookings*.",
+    "lead": "Tell us the dates, location and type of project. We will fine-tune the package and equipment together."
+  }
+}

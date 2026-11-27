@@ -1,0 +1,60 @@
+{
+  "hero": {
+    "title": "Fér filmová\n*škola*",
+    "lead": "Kurzy, workshopy a lektorská činnost. Příběh, kamera, improvizace a osobnostní rozvoj s lektorem, který si s kamerou splnil všechny své sny."
+  },
+  "bio": {
+    "portraitAlt": "Portrét Jiřího Kairose Zeinera",
+    "badge": "Lektor · Absolvent FAMU",
+    "label": "Lektor",
+    "title": "Jiří Kairos\n*Zeiner*",
+    "body": "Filmový a televizní producent, režisér, kameraman, básník, divadelní improvizátor, Sahaja jogín. Absolvent FAMU. Natáčí pro televizní společnosti jako BBC, Discovery Channel, National Geographic, FoxTV, NHK, MTV, ORF, ARTE a mnoho dalších.\n\nVlastník a CEO Fairfilmu. Před objektivem jeho kamery se objevuje mnoho významných osobností, skvělých herců, držitelů Oscara a dalších prestižních cen. Jeho právě dokončený film **Milá Emo** si získává v předpremiéře první okouzlené diváky.",
+    "quote": "Rád a vášnivě pracuji na poznání a osobnostním rozvoji. Stejně tak předávám dál, co se předat dá, a někdy i to, co se jen tak předat nedá."
+  },
+  "workshops": {
+    "label": "Kurzy a workshopy",
+    "title": "Naučte se\n*vyprávět*",
+    "intro": "Workshopy probíhají ve [Fairfilm studiu](page:studio), Dittrichova 11, Praha 2. Studenti mají slevu.",
+    "items": {
+      "camera": {
+        "title": "Před kamerou, za kamerou",
+        "sub": "Workshop pro přirozený tělesný a hlasový projev",
+        "text": "Abychom měli vyvážený pohled před kamerou i za kamerou, bývá většinou hostem profesionální herec.",
+        "price": "2 800 Kč",
+        "note": "dva čtyřhodinové workshopy"
+      },
+      "story": {
+        "title": "Poznej příběh",
+        "sub": "Půldenní zážitkový workshop",
+        "text": "Naše nevědomí nerozumí slovům, ale příběhům. V bezpečném prostoru si zažijete příběh všemi smysly. Ideální pro začínající spisovatele, filmaře, dramatiky a blogery. Hodí se i k přijímacím zkouškám na umělecké školy.",
+        "price": "2 200 Kč",
+        "note": "šestihodinový workshop"
+      },
+      "photo": {
+        "title": "Natáčej a foť bez úsilí",
+        "sub": "Půldenní workshop",
+        "text": "Zdokonalíte se v základech a vaše snímky se mohou vyrovnat profesionálním, někdy je i předčít. Krajina, portrét, výtvarná fotografie, sociální sítě, produkty.",
+        "price": "2 500 Kč",
+        "note": "šestihodinový workshop"
+      },
+      "improv": {
+        "title": "Kurz improvizace",
+        "sub": "s Jiřím Kairosem Zeinerem",
+        "text": "Improvizační cvičení na míru. Od teambuildingu až po základy divadelní improvizace. Vhodné pro každého, kdo chce na sobě pracovat a přitom se bavit.",
+        "price": "Na dotaz",
+        "note": "i jako teambuilding"
+      },
+      "meditation": {
+        "title": "Meditace Sahaja jógy",
+        "sub": "s Jiřím Kairosem Zeinerem",
+        "text": "Funkční meditace pro každého.",
+        "price": "Zdarma",
+        "note": "tradičně"
+      }
+    }
+  },
+  "cta": {
+    "title": "Přihlaste se na *workshop*.",
+    "lead": "Napište nám, o který kurz máte zájem. Pošleme vám termíny a podrobnosti."
+  }
+}

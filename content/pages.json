@@ -1,0 +1,203 @@
+{
+  "home": {
+    "cs": {
+      "path": "/",
+      "title": "Reklamní spoty a video prezentace | Fairfilm Praha",
+      "description": "Fairfilm je filmová a video produkce z Prahy. Natáčíme reklamní spoty, firemní videoprezentace, filmy a dokumenty. Kreativa, štáb, technika i postprodukce pod jednou střechou.",
+      "keywords": "výroba TV spotu, vytvoření firemního videa, firemní videoprezentace, natočení televizního spotu, propagační spot, infomercial, promo video, videoprodukce"
+    },
+    "en": {
+      "path": "/en/",
+      "title": "Fairfilm | Film & video production in Prague",
+      "description": "Fairfilm is a film and video production company based in Prague. Commercials, corporate films, documentaries, crews and a green-screen studio, all under one roof.",
+      "keywords": "video production Prague, film production Czech Republic, commercials, corporate video, camera crew Prague, green screen studio Prague"
+    }
+  },
+  "production": {
+    "aliases": [
+      "/produkce_film_tv_reklama/filmova-televizni-produkce.html"
+    ],
+    "cs": {
+      "path": "/produkce/",
+      "title": "Filmová a televizní produkce, prezentační filmy | Fairfilm",
+      "description": "Filmová a televizní produkce Fairfilm: videoprodukce, filmový a televizní štáb, zvukaři, trikový ateliér, AI art i workshopy. Ukázky naší práce a kompletní servis v Praze.",
+      "keywords": "filmová produkce, televizní produkce, výroba prezentačních filmů, kameraman Praha, DOP, showreel, AV produkce"
+    },
+    "en": {
+      "path": "/en/production/",
+      "title": "Film & TV production services in Prague | Fairfilm",
+      "description": "Fairfilm production services: video production, film and TV crews, sound recordists, a chroma-key studio, AI art and workshops. Full service in Prague and across the Czech Republic.",
+      "keywords": "film production Prague, TV production Czech Republic, production services, cinematographer Prague, DOP reel"
+    }
+  },
+  "videoProduction": {
+    "aliases": [
+      "/produkce_film_tv_reklama/video-produkce-praha/video-produkce-praha.html"
+    ],
+    "cs": {
+      "path": "/produkce/video-produkce/",
+      "title": "Videoprodukce Praha | Fairfilm",
+      "description": "Videoprodukce v Praze: firemní a korporátní videa, natáčení eventů a konferencí, rozhovory, promo videa a video reklama. Od námětu po hotové video.",
+      "keywords": "videoprodukce Praha, výroba videa, natáčení videa, video produkce Praha, video reklama, výroba reklamního videa, natáčení eventu, videoprodukce pro firmy, promo video"
+    },
+    "en": {
+      "path": "/en/production/video-production/",
+      "title": "Video production Prague | Fairfilm",
+      "description": "Video production in Prague: corporate films, event and conference coverage, interviews, promo videos and video advertising. From the first idea to the final cut.",
+      "keywords": "video production Prague, corporate video Prague, event filming, promo video, video production company Czech Republic"
+    }
+  },
+  "aiArt": {
+    "aliases": [
+      "/produkce_film_tv_reklama/ai-designer-Zeiner-ai-design/ai-design.html"
+    ],
+    "cs": {
+      "path": "/produkce/ai-art/",
+      "title": "AI Art, kreativní produkce | Fairfilm",
+      "description": "AI Art a AI design od Jiřího Kairose Zeinera. Realistický i fantasy design, sci-fi obrazy a robotické vize pro kampaně, značky i galerie.",
+      "keywords": "AI design, AI designer Zeiner, Midjourney designer, AI art Praha, realistický design, fantasy design, sci-fi obrazy, robotický design"
+    },
+    "en": {
+      "path": "/en/production/ai-art/",
+      "title": "AI Art | Creative production | Fairfilm",
+      "description": "AI art and AI design by Jiří Kairos Zeiner. Realistic and fantasy design, sci-fi paintings and robotic visions for campaigns, brands and galleries.",
+      "keywords": "AI design, AI designer Zeiner, Midjourney designer, Prague, realistic design, fantasy design, sci-fi paintings, robotic design"
+    }
+  },
+  "studio": {
+    "aliases": [
+      "/produkce_film_tv_reklama/trikove-studio-greenscreen-praha/trikove-studio-bluescreen-praha.html"
+    ],
+    "cs": {
+      "path": "/produkce/atelier/",
+      "title": "Ateliér a trikové studio Praha | Fairfilm",
+      "description": "Klíčovací ateliér a trikové studio v centru Prahy. Greenscreen i bluescreen, virtuální TV studio, pack shoty, livestream a video stream.",
+      "keywords": "klíčovací ateliér Praha, bluescreen, greenscreen, trikové studio, trikový ateliér Praha, TV virtuální studio, pack shot studio, televizní studio Praha centrum, livestream, video stream"
+    },
+    "en": {
+      "path": "/en/production/studio/",
+      "title": "Chroma-key studio Prague | Fairfilm",
+      "description": "Green-screen and blue-screen studio in the centre of Prague. Virtual TV studio, pack shots, livestreaming and video streaming.",
+      "keywords": "chromakey studio Prague, green screen studio Prague, blue screen studio, virtual TV studio, pack shot studio, livestream studio Prague"
+    }
+  },
+  "filmCrew": {
+    "aliases": [
+      "/produkce_film_tv_reklama/filmovy-stab-praha-cr/filmovy-stab-praha-cr.html"
+    ],
+    "cs": {
+      "path": "/produkce/filmovy-stab/",
+      "title": "Filmový štáb a kameraman Jiří Zeiner | Fairfilm",
+      "description": "Filmový štáb v Praze a po celé České republice. Kameraman Jiří Zeiner, kamery RED 8K, ARRI a Sony, kompletní technika a zkušený tým.",
+      "keywords": "filmový kameraman Praha, filmový štáb Praha, televizní kameraman, Jiří Zeiner, RED 8K, ARRI Alexa, Česká republika"
+    },
+    "en": {
+      "path": "/en/production/film-crew/",
+      "title": "Film crew & cinematographer Prague | Fairfilm",
+      "description": "Film crew in Prague and across the Czech Republic. Cinematographer Jiří Zeiner, RED 8K, ARRI and Sony cameras, full equipment and an experienced team.",
+      "keywords": "film crew Prague, cinematographer Prague, DOP Czech Republic, camera crew hire, RED 8K, ARRI Alexa"
+    }
+  },
+  "tvCrew": {
+    "aliases": [
+      "/produkce_film_tv_reklama/televizni-stab-nataceni-firemni-propagace/televizni-stab-nataceni-firemni-propagace.html"
+    ],
+    "cs": {
+      "path": "/produkce/televizni-stab/",
+      "title": "Televizní štáb s kamerou XDCAM | Fairfilm",
+      "description": "Televizní štáb v broadcast kvalitě. Profesionální kameraman pro zpravodajství, publicistiku, natáčení firemních prezentací a výrobu promo videa.",
+      "keywords": "televizní štáb, broadcast kvalita, profesionální kameraman, natáčení firemní prezentace, natočení firemního videa, výroba promo videa, XDCAM"
+    },
+    "en": {
+      "path": "/en/production/tv-crew/",
+      "title": "TV broadcast camera crew Czech Republic | Fairfilm",
+      "description": "Broadcast-quality TV crew. Professional camera operators for news, current affairs, corporate shoots and promo videos in Prague and the Czech Republic.",
+      "keywords": "TV crew Prague, broadcast camera crew Czech Republic, ENG crew, XDCAM, video crew hire"
+    }
+  },
+  "soundCrew": {
+    "aliases": [
+      "/produkce_film_tv_reklama/tv-zvukar/tv-zvukar-praha.html"
+    ],
+    "cs": {
+      "path": "/produkce/zvukari/",
+      "title": "Zvukaři pro film a televizi | Fairfilm",
+      "description": "Zvukaři pro film, televizi a reklamu. Zkušený zvukař na plac v Praze i po celé ČR s vlastní profesionální technikou.",
+      "keywords": "zvukař pro film, televizní zvukař, zvukař na plac, filmový zvukař Praha, zvuk na place, natáčení zvuku"
+    },
+    "en": {
+      "path": "/en/production/sound/",
+      "title": "Sound recordists for film & TV in Prague | Fairfilm",
+      "description": "Sound recordists for film, television and commercials. Experienced location sound in Prague and across the Czech Republic, with professional gear.",
+      "keywords": "soundman Prague, sound recordist Czech Republic, location sound, film sound, TV sound"
+    }
+  },
+  "academy": {
+    "aliases": [
+      "/produkce_film_tv_reklama/kurzy-workshopy/"
+    ],
+    "cs": {
+      "path": "/produkce/akademie/",
+      "title": "Kurzy a workshopy | Fairfilm akademie",
+      "description": "Fairfilm akademie: kurzy a workshopy Jiřího Kairose Zeinera. Příběh, improvizace, fotografie a meditace pro jednotlivce i firemní týmy.",
+      "keywords": "Fairfilm akademie, kurzy, workshopy, Jiří Kairos Zeiner, příběh, improvizace, fotografie, meditace, teambuilding"
+    },
+    "en": {
+      "path": "/en/production/academy/",
+      "title": "Fairfilm Academy | Courses & workshops",
+      "description": "Fairfilm Academy: courses and workshops by Jiří Kairos Zeiner. Storytelling, improvisation, photography and meditation for individuals and company teams.",
+      "keywords": "Fairfilm Academy, courses, workshops, storytelling, improvisation, photography, meditation, team building Prague"
+    }
+  },
+  "corporate": {
+    "aliases": [
+      "/vyroba-firemni-videoprezentace-promo-video/videoprezentace-nataceni-vyroba-videa.html"
+    ],
+    "cs": {
+      "path": "/firemni-prezentace/",
+      "title": "Prezentační video pro firmy | Fairfilm",
+      "description": "Výroba firemní videoprezentace a prezentačního videa. Od scénáře přes natáčení ve vaší firmě po hotové video pro web, veletrhy i obchodní jednání.",
+      "keywords": "výroba firemní videoprezentace, natočení firemní prezentace, produkce firemní video, vytvoření promo videa, výroba prezentačního videa, videoprodukce"
+    },
+    "en": {
+      "path": "/en/corporate-video/",
+      "title": "Corporate video production Prague | Fairfilm",
+      "description": "Corporate films and presentation videos. From script through filming at your company to a finished video for your website, trade fairs and sales meetings.",
+      "keywords": "corporate video production Prague, company presentation video, promo video, corporate film Czech Republic"
+    }
+  },
+  "commercials": {
+    "aliases": [
+      "/nataceni-vyroba-reklamy-reklamniho-spotu/nataceni-vytvoreni-reklama-spot.html"
+    ],
+    "cs": {
+      "path": "/reklamni-spoty/",
+      "title": "Výroba TV reklamy a reklamního spotu | Fairfilm",
+      "description": "Výroba TV reklamy a reklamních spotů pro televizi i internet. Pracujete přímo s režisérem a filmovou produkcí, bez prostředníků a zbytečných nákladů.",
+      "keywords": "výroba TV spotu, televizní spot, výrobce televizní reklamy, výroba reklamního spotu pro internet, vytvoření reklamního spotu, výrobce propagačního spotu"
+    },
+    "en": {
+      "path": "/en/commercials/",
+      "title": "TV commercials & advertising spots | Fairfilm Prague",
+      "description": "Production of TV commercials and online advertising spots. Work directly with the director and a film production team, with no middlemen and no wasted budget.",
+      "keywords": "TV commercial production Prague, advertising spot, online video ad, commercial production Czech Republic"
+    }
+  },
+  "contact": {
+    "aliases": [
+      "/Fairfilm_kontakt/"
+    ],
+    "cs": {
+      "path": "/kontakt/",
+      "title": "Kontakt | Fairfilm",
+      "description": "Kontakt na filmovou a video produkci Fairfilm v Praze. Zavolejte, napište nebo pošlete nezávaznou poptávku. Konzultace je zdarma a rovnou s režisérem.",
+      "keywords": "Fairfilm kontakt, video produkce Praha kontakt, poptávka videa, reklamní spot poptávka, ateliér Dittrichova Praha"
+    },
+    "en": {
+      "path": "/en/contact/",
+      "title": "Contact | Fairfilm Prague",
+      "description": "Contact Fairfilm, film and video production in Prague. Call, email or send a no-obligation enquiry. The consultation is free and directly with the director.",
+      "keywords": "Fairfilm contact, video production Prague contact, camera crew hire Prague, film production enquiry"
+    }
+  }
+}

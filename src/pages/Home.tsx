@@ -1,10 +1,9 @@
 import { m, useMotionValue, useScroll, useSpring, useTransform } from 'motion/react'
-import { ArrowUpRight } from 'lucide-react'
-import { Component, lazy, startTransition, Suspense, useEffect, useRef, useState, type PointerEvent, type ReactNode } from 'react'
-import { Link } from 'react-router-dom'
-import { Deferred } from '../components/Deferred'
-import { useIntroDone } from '../components/IntroContext'
-import { useVideoInView } from '../hooks/useVideoInView'
+import { ArrowUpRight, Pause, Play } from 'lucide-react'
+import { useEffect, useRef, useState, type PointerEvent } from 'react'
+import cs from '../../content/cs/home.json'
+import en from '../../content/en/home.json'
+import { PageLink } from '../components/PageLink'
 import { Button } from '../components/ui/Button'
 import { CTA } from '../components/ui/CTA'
 import { LogoCarousel } from '../components/ui/LogoCarousel'
@@ -12,97 +11,57 @@ import { Reveal } from '../components/ui/Reveal'
 import { SectionHead } from '../components/ui/SectionHead'
 import { SplitText } from '../components/ui/SplitText'
 import { VideoPlayer } from '../components/ui/VideoPlayer'
-import { process, productionLinks, site } from '../data/site'
+import { site } from '../data/site'
+import { useCommon, defineCopy, useCopy } from '../i18n/copy'
+import { useRoute } from '../i18n/locale'
+import type { PageId } from '../i18n/pages'
+import { useVideoInView } from '../hooks/useVideoInView'
 import { EASE_OUT, cx, media } from '../lib'
+import { productionPages } from '../nav'
 import s from './Home.module.scss'
 
-// three.js is heavy: load the 3D showcase in its own chunk
-const loadShowcase = () => import('../components/three/CameraShowcase')
-const CameraShowcase = lazy(loadShowcase)
-
-/** If the 3D chunk fails to load (offline, blocked), skip the section instead of crashing the page. */
-class SkipOnError extends Component<{ children: ReactNode }, { failed: boolean }> {
-  state = { failed: false }
-  static getDerivedStateFromError() {
-    return { failed: true }
-  }
-  render() {
-    return this.state.failed ? null : this.props.children
-  }
-}
+const copy = defineCopy(cs, en)
 
 export function Home() {
   return (
     <>
       <Hero />
-      <DeferredShowcase />
-      {/* below the fold: rendered after first paint, one section per idle slot */}
-      <Deferred order={0}>
-        <Showreel />
-      </Deferred>
-      <Deferred order={2}>
-        <Process />
-        <Services />
-      </Deferred>
-      <Deferred order={3}>
-        <Clients />
-      </Deferred>
-      <Deferred order={4}>
-        <Divisions />
-        <CTA />
-      </Deferred>
+      <Technique />
+      <Showreel />
+      <Process />
+      <Services />
+      <Clients />
+      <Divisions />
+      <CTA />
     </>
   )
 }
 
-/**
- * The 3D section boots right away, in parallel with the hero, so it is live by the time the visitor gets
- * there: the model download starts at once, three.js loads in its own chunk and the scene mounts on the
- * next frame. Until it is warmed up the section shows a still of the camera.
- */
-function DeferredShowcase() {
-  const [boot, setBoot] = useState(false)
-  useEffect(() => {
-    let alive = true
-    const link = Object.assign(document.createElement('link'), { rel: 'preload', as: 'fetch', href: media('3d/camera.glb'), crossOrigin: 'anonymous' })
-    document.head.appendChild(link)
-    void loadShowcase().then(() => alive && startTransition(() => setBoot(true)))
-    return () => {
-      alive = false
-      link.remove()
-    }
-  }, [])
-
-  const poster = <ShowcasePlaceholder />
-  if (!boot) return poster
-  return (
-    <SkipOnError>
-      <Suspense fallback={poster}>
-        <CameraShowcase />
-      </Suspense>
-    </SkipOnError>
-  )
-}
-
-/** Same footprint as the 3D section, with a still of the camera: what visitors see until the 3D is ready. */
-function ShowcasePlaceholder() {
-  return (
-    <section className={s.showcasePlaceholder} aria-hidden>
-      <div className={s.showcaseSticky}>
-        <img src={media('img/camera-poster.webp')} alt="" decoding="async" />
-      </div>
-    </section>
-  )
-}
-
-
 /* ------------------------------------------------------------------ */
 
 function Hero() {
-  const ready = useIntroDone()
+  const t = useCopy(copy).hero
+  const common = useCommon()
   const ref = useRef<HTMLElement>(null)
   const video = useRef<HTMLVideoElement>(null)
-  useVideoInView(video)
+  // null = automatic (plays unless reduced motion / Save-Data); true/false = the visitor's choice via the toggle
+  const [choice, setChoice] = useState<boolean | null>(null)
+  useVideoInView(video, choice)
+  // Reflects the real state of the video (it may have been started by the early script in index.html)
+  const [playing, setPlaying] = useState(true)
+  useEffect(() => {
+    const v = video.current
+    // oxlint-disable-next-line react/set-state-in-effect
+    if (v) setPlaying(!v.paused)
+  }, [])
+  const togglePlay = () => {
+    const v = video.current
+    if (!v) return
+    const next = v.paused
+    setChoice(next)
+    if (next) void v.play().catch(() => {})
+    else v.pause()
+  }
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start start', 'end start'] })
   const scale = useTransform(scrollYProgress, [0, 1], [1, 1.18])
   const y = useTransform(scrollYProgress, [0, 1], ['0%', '18%'])
@@ -111,14 +70,26 @@ function Hero() {
 
   const show = (delay: number) => ({
     initial: { opacity: 0, y: 18 },
-    animate: ready ? { opacity: 1, y: 0 } : undefined,
+    animate: { opacity: 1, y: 0 },
     transition: { duration: 0.8, ease: EASE_OUT, delay },
+    'data-noscript': 'show',
   })
 
   return (
     <section ref={ref} className={s.hero}>
       <m.div className={s.heroMedia} style={{ scale, y }}>
-        <video ref={video} autoPlay muted loop playsInline preload="auto" poster={media('video/hero-poster.webp')}>
+        {/* No autoPlay attribute: started by the early script in index.html (data-autoplay) unless reduced motion / Save-Data */}
+        <video
+          ref={video}
+          data-autoplay
+          muted
+          loop
+          playsInline
+          preload="none"
+          poster={media('video/hero-poster.webp')}
+          onPlay={() => setPlaying(true)}
+          onPause={() => setPlaying(false)}
+        >
           {/* MP4 first: Safari loops H.264 reliably, while its WebM looping is flaky */}
           <source src={media('video/hero.mp4')} type="video/mp4" />
           <source src={media('video/hero.webm')} type="video/webm" />
@@ -126,53 +97,120 @@ function Hero() {
       </m.div>
       <div className={s.heroShade} />
 
-      {/* Letterbox bars open once the intro is done */}
+      {/* Letterbox bars open on load */}
       <m.div
         className={cx(s.letterbox, s.lbTop)}
         initial={{ scaleY: 1 }}
-        animate={ready ? { scaleY: 0.28 } : undefined}
+        animate={{ scaleY: 0.28 }}
         transition={{ duration: 1.6, ease: [0.7, 0, 0.2, 1], delay: 0.1 }}
+        data-noscript="hide"
       />
       <m.div
         className={cx(s.letterbox, s.lbBottom)}
         initial={{ scaleY: 1 }}
-        animate={ready ? { scaleY: 0.28 } : undefined}
+        animate={{ scaleY: 0.28 }}
         transition={{ duration: 1.6, ease: [0.7, 0, 0.2, 1], delay: 0.1 }}
+        data-noscript="hide"
       />
 
       <m.div className={s.heroInner} style={{ y: contentY, opacity: fade }}>
         <m.p className={s.heroEyebrow} {...show(0.05)}>
-          Filmová & video produkce · Praha
+          {t.eyebrow}
         </m.p>
-        <SplitText
-          as="h1"
-          text={'Videa, která\n*pracují* pro\nváš podnik'}
-          className={s.heroTitle}
-          trigger={ready}
-          delay={0.08}
-          stagger={0.06}
-        />
-        <div className={s.heroBottom}>
-          <m.p className={s.heroLead} {...show(0.2)}>
-            {site.subclaim}
-          </m.p>
-          <m.div className={s.heroActions} {...show(0.3)}>
-            <Button href="#showreel">Showreel</Button>
-            <Button to="/kontakt" variant="ghost">
-              Nezávazná konzultace
-            </Button>
-          </m.div>
-        </div>
+        <SplitText as="h1" text={t.title} className={s.heroTitle} trigger delay={0.08} stagger={0.06} />
+        <m.div className={s.heroActions} {...show(0.3)}>
+          <Button href="#showreel">{t.showreel}</Button>
+          <Button page="contact" variant="ghost">
+            {t.consult}
+          </Button>
+        </m.div>
       </m.div>
+
+      <button
+        type="button"
+        className={s.heroToggle}
+        onClick={togglePlay}
+        aria-label={playing ? common.backgroundVideo.pause : common.backgroundVideo.play}
+        title={playing ? common.backgroundVideo.pause : common.backgroundVideo.play}
+        data-noscript="hide"
+      >
+        {playing ? <Pause size={13} fill="currentColor" aria-hidden /> : <Play size={13} fill="currentColor" aria-hidden />}
+      </button>
     </section>
   )
 }
 
 /* ------------------------------------------------------------------ */
 
+const techniqueItems = ['camera', 'optics', 'onSet'] as const
+
+/** Our equipment: the four captions of the former 3D camera, on two stills. */
+function Technique() {
+  const t = useCopy(copy).technique
+  return (
+    <section className={s.tech} aria-labelledby="technika">
+      <div className="container">
+        <SectionHead id="technika" label={t.label} title={t.title} />
+
+        <div className={s.techGrid}>
+          <Reveal className={s.techFigure}>
+            <img
+              src={media('img/camera-alexa-960.webp')}
+              srcSet={`${media('img/camera-alexa-960.webp')} 960w, ${media('img/camera-alexa-1920.webp')} 1920w`}
+              sizes="(min-width: 1440px) 760px, (min-width: 1100px) 53vw, 100vw"
+              width={1920}
+              height={1080}
+              alt={t.imageAlt}
+              loading="lazy"
+              decoding="async"
+            />
+          </Reveal>
+
+          <ol className={s.techList}>
+            {techniqueItems.map((key, i) => {
+              const item = t.items[key]
+              return (
+                <Reveal as="li" key={key} delay={i * 0.08}>
+                  <p className={s.capIdx}>
+                    {String(i + 1).padStart(2, '0')} <i aria-hidden /> {item.kicker}
+                  </p>
+                  <h3>{item.title}</h3>
+                  <p>{item.text}</p>
+                </Reveal>
+              )
+            })}
+          </ol>
+        </div>
+
+        <Reveal className={s.rolling}>
+          <img
+            src={media('img/kamera-jede-960.webp')}
+            srcSet={`${media('img/kamera-jede-960.webp')} 960w, ${media('img/kamera-jede-1920.webp')} 1920w`}
+            sizes="(min-width: 1440px) 1340px, 100vw"
+            width={1920}
+            height={1081}
+            alt={t.action.imageAlt}
+            loading="lazy"
+            decoding="async"
+          />
+          <div className={s.rollingBody}>
+            <p className={s.capIdx}>
+              04 <i aria-hidden /> {t.action.kicker}
+            </p>
+            <h3>{t.action.title}</h3>
+            <p>{t.action.text}</p>
+            <Button page="filmCrew">{t.action.link}</Button>
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  )
+}
+
 /* ------------------------------------------------------------------ */
 
 function Showreel() {
+  const t = useCopy(copy).showreel
   const ref = useRef<HTMLElement>(null)
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'center center'] })
   const scale = useTransform(scrollYProgress, [0, 1], [0.84, 1])
@@ -180,17 +218,9 @@ function Showreel() {
   return (
     <section ref={ref} className={s.showreel} id="showreel">
       <div className="container">
-        <SectionHead
-          label="Showreel"
-          title={'Filmy, reklamy\n& *dokumenty*'}
-          intro={<p>Natáčíme pro BBC, Discovery Channel, National Geographic i Českou televizi. Stejnou kvalitu přinášíme i značkám a firmám.</p>}
-        />
+        <SectionHead label={t.label} title={t.title} intro={<p>{t.intro}</p>} link={{ page: 'production', label: t.link }} />
         <m.div style={{ scale }} className={s.reelWrap}>
-          <VideoPlayer
-            src={site.reelUrl}
-            poster={media('video/reel-poster.webp')}
-            title="Showreel Fairfilm Prague"
-          />
+          <VideoPlayer src={site.reelUrl} poster={media('video/reel-poster.webp')} title={t.playerTitle} />
         </m.div>
       </div>
     </section>
@@ -199,17 +229,20 @@ function Showreel() {
 
 /* ------------------------------------------------------------------ */
 
+const processSteps = ['consult', 'concept', 'production', 'impact'] as const
+
 function Process() {
+  const t = useCopy(copy).process
   return (
     <section className={s.process}>
       <div className="container">
-        <SectionHead label="Jak spolupráce probíhá" title={'Od nápadu\npo *výsledek*'} />
+        <SectionHead label={t.label} title={t.title} link={{ page: 'corporate', hash: 'postup', label: t.link }} />
         <ol className={s.steps}>
-          {process.map((p, i) => (
-            <Reveal as="li" key={p.key} className={s.step} delay={i * 0.1}>
+          {processSteps.map((key, i) => (
+            <Reveal as="li" key={key} className={s.step} delay={i * 0.1}>
               <span className={s.stepNum}>{String(i + 1).padStart(2, '0')}</span>
-              <h3>{p.key}</h3>
-              <p>{p.text}</p>
+              <h3>{t.steps[key].title}</h3>
+              <p>{t.steps[key].text}</p>
             </Reveal>
           ))}
         </ol>
@@ -221,15 +254,16 @@ function Process() {
 /* ------------------------------------------------------------------ */
 
 const services = [
-  { title: 'Reklamní spoty', note: 'TV · online · sociální sítě', to: '/reklamni-spoty', clip: 'spot' },
-  { title: 'Firemní prezentace', note: 'B2B · veletrhy · employer branding', to: '/firemni-prezentace', clip: 'corporate' },
-  { title: 'Film & dokument', note: 'Hrané filmy · TV pořady', to: '/produkce', clip: 'film' },
-  { title: 'Věda & technologie', note: 'Laboratoře · průmysl · výroba', to: '/firemni-prezentace', clip: 'science' },
-  { title: 'Rozhovory & storytelling', note: 'Výpovědi · portréty · kampaně', to: '/produkce/video-produkce', clip: 'interview' },
-  { title: 'AI Art', note: 'Robofilosofie · AI design', to: '/produkce/ai-art', clip: 'robot' },
-]
+  { key: 'spot', page: 'commercials', clip: 'spot' },
+  { key: 'corporate', page: 'corporate', clip: 'corporate' },
+  { key: 'film', page: 'production', clip: 'film' },
+  { key: 'science', page: 'corporate', clip: 'science' },
+  { key: 'interview', page: 'videoProduction', clip: 'interview' },
+  { key: 'aiArt', page: 'aiArt', clip: 'robot' },
+] as const satisfies readonly { key: keyof typeof cs.services.items; page: PageId; clip: string }[]
 
 function Services() {
+  const t = useCopy(copy).services
   const [active, setActive] = useState<number | null>(null)
   const listRef = useRef<HTMLDivElement>(null)
   const videos = useRef<(HTMLVideoElement | null)[]>([])
@@ -256,26 +290,22 @@ function Services() {
   return (
     <section className={s.services}>
       <div className="container">
-        <SectionHead
-          label="Co děláme"
-          title={'Od spotu\npo *celovečerák*'}
-        />
+        <SectionHead label={t.label} title={t.title} />
         <div ref={listRef} className={s.svcWrap} onPointerMove={onMove} onPointerLeave={() => setActive(null)}>
           <ul className={s.svcList}>
-          {services.map((svc, i) => (
-            <Reveal as="li" key={svc.title} delay={i * 0.05}>
-              <Link
-                to={svc.to}
-                className={cx(s.svcRow, active !== null && active !== i && s.svcDim)}
-                onPointerEnter={() => setActive(i)}
-                data-cursor="Otevřít"
-              >
-                <span className={s.svcTitle}>{svc.title}</span>
-                <span className={s.svcNote}>{svc.note}</span>
-                <ArrowUpRight className={s.svcArrow} size={28} />
-              </Link>
-            </Reveal>
-          ))}
+            {services.map((svc, i) => (
+              <Reveal as="li" key={svc.key} delay={i * 0.05}>
+                <PageLink
+                  to={svc.page}
+                  className={cx(s.svcRow, active !== null && active !== i && s.svcDim)}
+                  onPointerEnter={() => setActive(i)}
+                >
+                  <span className={s.svcTitle}>{t.items[svc.key].title}</span>
+                  <span className={s.svcNote}>{t.items[svc.key].note}</span>
+                  <ArrowUpRight className={s.svcArrow} size={28} aria-hidden />
+                </PageLink>
+              </Reveal>
+            ))}
           </ul>
 
           <m.div
@@ -284,6 +314,7 @@ function Services() {
             animate={{ opacity: active === null ? 0 : 1, scale: active === null ? 0.6 : 1 }}
             transition={{ duration: 0.4, ease: EASE_OUT }}
             aria-hidden
+            data-noscript="hide"
           >
             {services.map((svc, i) => (
               <video
@@ -309,14 +340,11 @@ function Services() {
 /* ------------------------------------------------------------------ */
 
 function Clients() {
+  const t = useCopy(copy).clients
   return (
     <section className={s.clients}>
       <div className="container">
-        <SectionHead
-          label="Reference"
-          tone="light"
-          title={'Firmy, které nám\n*důvěřují*'}
-        />
+        <SectionHead label={t.label} tone="light" title={t.title} link={{ page: 'production', label: t.link }} />
       </div>
       <LogoCarousel />
     </section>
@@ -325,40 +353,43 @@ function Clients() {
 
 /* ------------------------------------------------------------------ */
 
-/* ------------------------------------------------------------------ */
-
-const divisionImages: Record<string, string> = {
-  '/produkce/video-produkce': 'img/svc-korporatni.webp',
-  '/produkce/ai-art': 'ai/d3d2a48.webp',
-  '/produkce/atelier': 'img/studio-green.webp',
-  '/produkce/filmovy-stab': 'stills/still-01.webp',
-  '/produkce/televizni-stab': 'img/svc-rozhovory.webp',
-  '/produkce/zvukari': 'stills/still-02.webp',
-  '/produkce/akademie': 'img/svc-socialni-site.webp',
+const divisionImages: Record<(typeof productionPages)[number], string> = {
+  videoProduction: 'img/svc-korporatni.webp',
+  aiArt: 'ai/d3d2a48.webp',
+  studio: 'img/studio-green.webp',
+  filmCrew: 'stills/still-01.webp',
+  tvCrew: 'img/svc-rozhovory.webp',
+  soundCrew: 'stills/still-02.webp',
+  academy: 'img/svc-socialni-site.webp',
 }
 
+/** Grid of all production divisions (also used on the Production page). */
 export function Divisions() {
+  const t = useCopy(copy).divisions
+  const common = useCommon()
+  const route = useRoute()
   return (
     <section className={s.divisions}>
       <div className="container">
         <SectionHead
-          label="Produkce"
-          title={'Vše pod jednou\n*střechou*'}
+          label={t.label}
+          title={t.title}
+          link={route.id === 'production' ? undefined : { page: 'production', label: t.link }}
         />
         <div className={s.divGrid}>
-          {productionLinks.map((d, i) => (
-            <Reveal key={d.to} delay={(i % 3) * 0.08} className={cx(s.divCell, (i === 0 || i === productionLinks.length - 1) && s.divWide)}>
-              <Link to={d.to} className={s.divCard} data-cursor="Zobrazit">
-                <img src={media(divisionImages[d.to])} alt="" loading="lazy" decoding="async" />
+          {productionPages.map((id, i) => (
+            <Reveal key={id} delay={(i % 3) * 0.08} className={cx(s.divCell, (i === 0 || i === productionPages.length - 1) && s.divWide)}>
+              <PageLink to={id} className={s.divCard}>
+                <img src={media(divisionImages[id])} alt="" loading="lazy" decoding="async" />
                 <span className={s.divShade} />
                 <span className={s.divBody}>
-                  <strong>{d.label}</strong>
-                  <small>{d.note}</small>
+                  <strong>{common.pages[id].label}</strong>
+                  <small>{common.pages[id].note}</small>
                 </span>
                 <span className={s.divArrow}>
-                  <ArrowUpRight size={20} />
+                  <ArrowUpRight size={20} aria-hidden />
                 </span>
-              </Link>
+              </PageLink>
             </Reveal>
           ))}
         </div>

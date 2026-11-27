@@ -1,0 +1,42 @@
+{
+  "hero": {
+    "title": "Video production\nin *Prague*",
+    "lead": "[Corporate video](page:corporate), events, interviews and videos with a clear purpose."
+  },
+  "intro": {
+    "statement": "Creative video production backed by extensive experience making programmes in *Europe* and *North America*.",
+    "body": "Thanks to our close work with many international broadcasters and major companies, we can offer filming with state-of-the-art technology at very competitive prices.\n\n**Give us a try.** We are among the most sought-after production companies, and we deal with every client directly, with no middlemen."
+  },
+  "formats": {
+    "label": "Formats",
+    "title": "What we\n*film* for you",
+    "tags": {
+      "presentation": "Company presentations",
+      "companyVideo": "Corporate video production",
+      "product": "Product videos",
+      "events": "Event filming",
+      "vr": "360 VR videos",
+      "videoPresentation": "Video presentations",
+      "corporate": "Corporate video",
+      "spots": "Commercials",
+      "interviews": "Interviews and testimonials"
+    },
+    "gallery": {
+      "corporate": "Corporate video",
+      "events": "Conferences and events",
+      "interviews": "Interviews",
+      "product": "Product videos",
+      "social": "Social media",
+      "promo": "Promo video"
+    }
+  },
+  "showreel": {
+    "label": "Showreel",
+    "title": "See how\nwe *work*",
+    "playerTitle": "Showreel Fairfilm",
+    "playerMeta": "Video production Prague"
+  },
+  "cta": {
+    "title": "Discover our secret to the *best* value for money."
+  }
+}

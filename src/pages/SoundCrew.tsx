@@ -1,33 +1,35 @@
+import cs from '../../content/cs/soundCrew.json'
+import en from '../../content/en/soundCrew.json'
+import { RichText } from '../components/Rich'
 import { CTA } from '../components/ui/CTA'
 import { PageHero } from '../components/ui/PageHero'
 import { Reveal } from '../components/ui/Reveal'
 import { SectionHead } from '../components/ui/SectionHead'
+import { defineCopy, useCopy } from '../i18n/copy'
 import { cx, media } from '../lib'
 import { Card, Checks } from './blocks'
 import s from './Page.module.scss'
 
+const copy = defineCopy(cs, en)
+
 export function SoundCrew() {
+  const t = useCopy(copy)
+
   return (
     <>
-      <PageHero
-        crumbs={[{ label: 'Produkce', to: '/produkce' }, { label: 'Zvukaři' }]}
-        title={'Zvukaři\npro film, TV\n& *reklamu*'}
-        lead="Filmový a televizní zvukař na volné noze. Zkušení profesionálové s praxí zejména pro americké, britské a německé televizní společnosti a produkce."
-        image={media('stills/still-02.webp')}
-      />
+      <PageHero title={t.hero.title} lead={t.hero.lead} image={media('stills/still-02.webp')} />
 
       <section className={s.section} id="obsah">
         <div className="container">
           <div className={s.split}>
             <Reveal className={s.gearShot} y={30}>
-              <img src={media('img/zvukar.webp')} alt="Směrový mikrofon s ochranou proti větru" loading="lazy" decoding="async" />
+              <img src={media('img/zvukar.webp')} alt={t.intro.imageAlt} loading="lazy" decoding="async" />
             </Reveal>
             <div>
-              <SectionHead label="Zvuk, který se nedá přehlédnout" title={'Dobrý obraz\npotřebuje *skvělý*\nzvuk'} align="stack" />
+              <SectionHead label={t.intro.label} title={t.intro.title} align="stack" />
               <Reveal className={s.body}>
                 <p>
-                  Sound Devices, Sennheiser, Sanken. Vybavení vyzkoušené pro světové televize, od rozhovorů v kanceláři po
-                  natáčení pod vodou.
+                  <RichText text={t.intro.text} />
                 </p>
               </Reveal>
             </div>
@@ -37,40 +39,29 @@ export function SoundCrew() {
 
       <section className={cx(s.section, s.alt)}>
         <div className="container">
-          <SectionHead label="Sestavy" title={'Vyberte si\n*sestavu*'} intro={<p>Cena je uvedena bez 21% DPH.</p>} />
+          <SectionHead label={t.setups.label} title={t.setups.title} intro={<p>{t.setups.intro}</p>} />
           <div className={s.grid2}>
-            <Card index="Sestava 01" title="Zvukař s vybavením pro TV a corporate" price={{ value: '8 600 Kč', note: 'natáčecí den' }}>
-              <Checks
-                items={[
-                  '8stopý Sound Devices MixPre II recorder / mixák',
-                  'Polopuška MKH 8060, MKH 8050, MKH 416 U3',
-                  '3 sady bezdrátových mikroportů Sennheiser SK/EK 2000 nebo ekvivalent',
-                  'Mikrofony Sanken COS 11 a Sennheiser',
-                  'Dvoukanálový odposlech pro režiséra',
-                  'Stereo mic kit',
-                  'Stereo set pro natáčení pod vodou (hydrofon)',
-                  'Stereo geofon · 5.1 biofon',
-                ]}
-              />
-              <p>Dalších 5 ks mikroportů k dispozici po 600 Kč za sadu. Při menším množství techniky možná sleva.</p>
+            <Card index={t.setups.tv.index} title={t.setups.tv.title} price={t.setups.tv.price}>
+              <Checks items={t.setups.tv.items} />
+              <p>{t.setups.tv.note}</p>
             </Card>
             <Card
-              index="Sestava 02"
-              title="Zvukař pro hrané filmy a TV spoty"
+              index={t.setups.film.index}
+              title={t.setups.film.title}
               featured
-              badge="Film"
-              price={{ value: 'Dle vybavení', note: 'na dotaz' }}
+              badge={t.setups.film.badge}
+              price={t.setups.film.price}
               delay={0.08}
             >
-              <p>Kompletní zvukové řešení pro hraný film a reklamu. K dispozici:</p>
-              <Checks items={['Mikrofonisté', 'Další vybavení podle vašich požadavků', 'Podporujeme neziskové projekty a startupy']} />
+              <p>{t.setups.film.text}</p>
+              <Checks items={t.setups.film.items} />
             </Card>
           </div>
-          <p className={s.note}>Natáčecí den se počítá do 10 hodin včetně dopravy na plac. Přesčasy 800 Kč / hod.</p>
+          <p className={s.note}>{t.setups.note}</p>
         </div>
       </section>
 
-      <CTA title="Rezervujte si *zvukaře* na svůj projekt." />
+      <CTA title={t.cta.title} lead={t.cta.lead} />
     </>
   )
 }

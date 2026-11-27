@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "title": "AI Art\n*Robophilosophy*",
+    "lead": "Creative production where film, design and artificial intelligence meet. Visuals, concepts and stories a camera could never capture on its own."
+  },
+  "gallery": {
+    "label": "Gallery",
+    "title": "Machines that\n*think*",
+    "intro": "The Robophilosophy series explores what makes us human through the faces of machines. We use AI design in campaigns, storyboards and key visuals, and as part of [live-action commercials](page:commercials).",
+    "openWork": "Open artwork {n}",
+    "workAlt": "Robophilosophy, artwork {n}"
+  },
+  "lightbox": {
+    "label": "Artwork preview",
+    "close": "Close",
+    "prev": "Previous artwork",
+    "next": "Next artwork"
+  },
+  "cta": {
+    "title": "Got an idea a *camera* can't shoot on its own?",
+    "lead": "We combine AI design with filmmaking craft, from concept to finished commercial."
+  }
+}
